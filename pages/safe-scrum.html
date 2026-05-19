@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAFe — Scaled Agile Framework | Scrum Master Prep</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><span>Scrum</span> Master Prep</div>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="agile-scrum.html">Agile Scrum</a>
+    <a href="safe-scrum.html" class="active">SAFe</a>
+    <a href="scrum-ceremonies.html">Ceremonies</a>
+    <a href="scrum-master-role.html">SM Role</a>
+    <a href="tools.html">Tools</a>
+    <a href="comparison.html">Compare</a>
+    <a href="interview-questions.html">Interview</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> / SAFe — Scaled Agile Framework</div>
+
+  <h1 class="page-title">🏢 <span>SAFe</span> — Scaled Agile Framework</h1>
+  <p class="page-subtitle">SAFe provides a structured approach for scaling Agile across large enterprises. It's the most widely adopted scaling framework, used by 70%+ of Fortune 100 companies.</p>
+
+  <!-- OVERVIEW -->
+  <div class="section" id="overview">
+    <h2>What is SAFe?</h2>
+    <p>The Scaled Agile Framework (SAFe) is a set of organization and workflow patterns intended to guide enterprises in scaling lean and agile practices. It was created by Dean Leffingwell and is maintained by Scaled Agile, Inc.</p>
+
+    <div class="stats-row">
+      <div class="stat-item">
+        <div class="stat-num">4</div>
+        <div class="stat-label">Configurations</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">10</div>
+        <div class="stat-label">Core Principles</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">7</div>
+        <div class="stat-label">Core Competencies</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">6.0</div>
+        <div class="stat-label">Current Version</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAFE CONFIGURATIONS -->
+  <div class="section" id="configurations">
+    <h2>SAFe Configurations</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg">
+        <text x="400" y="25" text-anchor="middle" fill="#61afef" font-size="16" font-weight="700">SAFe CONFIGURATIONS — Choose the Right Fit</text>
+
+        <!-- Essential -->
+        <rect x="20" y="50" width="170" height="100" rx="8" fill="rgba(86,211,100,0.1)" stroke="#56d364" stroke-width="1.5"/>
+        <text x="105" y="75" text-anchor="middle" fill="#56d364" font-size="13" font-weight="600">Essential SAFe</text>
+        <text x="105" y="95" text-anchor="middle" fill="#9da5b4" font-size="10">Team + ART level</text>
+        <text x="105" y="110" text-anchor="middle" fill="#9da5b4" font-size="10">50-125 people</text>
+        <text x="105" y="130" text-anchor="middle" fill="#7f848e" font-size="9">Starting point for most orgs</text>
+
+        <!-- Large Solution -->
+        <rect x="210" y="50" width="170" height="100" rx="8" fill="rgba(97,175,239,0.1)" stroke="#61afef" stroke-width="1.5"/>
+        <text x="295" y="75" text-anchor="middle" fill="#61afef" font-size="13" font-weight="600">Large Solution</text>
+        <text x="295" y="95" text-anchor="middle" fill="#9da5b4" font-size="10">Multiple ARTs</text>
+        <text x="295" y="110" text-anchor="middle" fill="#9da5b4" font-size="10">Solution Trains</text>
+        <text x="295" y="130" text-anchor="middle" fill="#7f848e" font-size="9">Complex systems</text>
+
+        <!-- Portfolio -->
+        <rect x="400" y="50" width="170" height="100" rx="8" fill="rgba(229,192,123,0.1)" stroke="#e5c07b" stroke-width="1.5"/>
+        <text x="485" y="75" text-anchor="middle" fill="#e5c07b" font-size="13" font-weight="600">Portfolio SAFe</text>
+        <text x="485" y="95" text-anchor="middle" fill="#9da5b4" font-size="10">Strategy + Investment</text>
+        <text x="485" y="110" text-anchor="middle" fill="#9da5b4" font-size="10">Lean Portfolio Mgmt</text>
+        <text x="485" y="130" text-anchor="middle" fill="#7f848e" font-size="9">Enterprise alignment</text>
+
+        <!-- Full -->
+        <rect x="590" y="50" width="190" height="100" rx="8" fill="rgba(198,120,221,0.1)" stroke="#c678dd" stroke-width="1.5"/>
+        <text x="685" y="75" text-anchor="middle" fill="#c678dd" font-size="13" font-weight="600">Full SAFe</text>
+        <text x="685" y="95" text-anchor="middle" fill="#9da5b4" font-size="10">All levels combined</text>
+        <text x="685" y="110" text-anchor="middle" fill="#9da5b4" font-size="10">Largest enterprises</text>
+        <text x="685" y="130" text-anchor="middle" fill="#7f848e" font-size="9">All 7 competencies</text>
+
+        <!-- Complexity arrow -->
+        <line x1="60" y1="180" x2="740" y2="180" stroke="#3e4451" stroke-width="1"/>
+        <text x="60" y="200" text-anchor="start" fill="#56d364" font-size="10">Simple</text>
+        <text x="700" y="200" text-anchor="end" fill="#c678dd" font-size="10">Complex</text>
+        <text x="400" y="200" text-anchor="middle" fill="#7f848e" font-size="11">Complexity & Scale →</text>
+
+        <text x="400" y="240" text-anchor="middle" fill="#e5c07b" font-size="12" font-weight="500">💡 Most teams start with Essential SAFe and evolve</text>
+        <text x="400" y="265" text-anchor="middle" fill="#7f848e" font-size="10">As a SM, you typically operate at Team + ART level (Essential SAFe)</text>
+      </svg>
+      <div class="diagram-caption">Four SAFe configurations — from Essential to Full</div>
+    </div>
+  </div>
+
+  <!-- SAFe PRINCIPLES -->
+  <div class="section" id="principles">
+    <h2>10 SAFe Principles</h2>
+    <ol>
+      <li><strong>#1 — Take an economic view:</strong> Deliver early and often, sequence jobs for maximum benefit, understand economic trade-offs</li>
+      <li><strong>#2 — Apply systems thinking:</strong> Understand the full value stream, optimize the whole, not parts</li>
+      <li><strong>#3 — Assume variability; preserve options:</strong> Maintain multiple design options, use set-based design</li>
+      <li><strong>#4 — Build incrementally with fast, integrated learning cycles:</strong> Short iterations with frequent integration</li>
+      <li><strong>#5 — Base milestones on objective evaluation of working systems:</strong> Demo real, working software</li>
+      <li><strong>#6 — Visualize and limit WIP, reduce batch sizes, manage queue lengths:</strong> Apply lean flow principles</li>
+      <li><strong>#7 — Apply cadence, synchronize with cross-domain planning:</strong> Regular rhythm reduces uncertainty</li>
+      <li><strong>#8 — Unlock the intrinsic motivation of knowledge workers:</strong> Autonomy, mastery, purpose</li>
+      <li><strong>#9 — Decentralize decision-making:</strong> Push decisions to the team level where possible</li>
+      <li><strong>#10 — Organize around value:</strong> Align teams to value streams, not functional silos</li>
+    </ol>
+  </div>
+
+  <!-- ART & PI PLANNING -->
+  <div class="section" id="art">
+    <h2>Agile Release Train (ART)</h2>
+    <p>The ART is the primary value delivery vehicle in SAFe. It's a long-lived team of Agile teams (typically 50-125 people) that plans, commits, and executes together.</p>
+
+    <div class="diagram-box">
+      <svg viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg">
+        <text x="400" y="25" text-anchor="middle" fill="#61afef" font-size="16" font-weight="700">AGILE RELEASE TRAIN (ART)</text>
+
+        <!-- ART container -->
+        <rect x="20" y="40" width="760" height="250" rx="12" fill="none" stroke="#61afef" stroke-width="2" stroke-dasharray="8,4"/>
+        <text x="40" y="65" fill="#61afef" font-size="12" font-weight="600">ART — 50-125 People</text>
+
+        <!-- RTE -->
+        <rect x="600" y="55" width="160" height="40" rx="6" fill="rgba(224,108,117,0.12)" stroke="#e06c75" stroke-width="1"/>
+        <text x="680" y="80" text-anchor="middle" fill="#e06c75" font-size="11" font-weight="600">RTE (Release Train Engineer)</text>
+
+        <!-- Teams -->
+        <rect x="40" y="100" width="150" height="70" rx="6" fill="rgba(86,211,100,0.1)" stroke="#56d364" stroke-width="1"/>
+        <text x="115" y="125" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Team 1</text>
+        <text x="115" y="142" text-anchor="middle" fill="#9da5b4" font-size="9">SM + PO + Devs</text>
+        <text x="115" y="158" text-anchor="middle" fill="#7f848e" font-size="8">Iteration execution</text>
+
+        <rect x="210" y="100" width="150" height="70" rx="6" fill="rgba(86,211,100,0.1)" stroke="#56d364" stroke-width="1"/>
+        <text x="285" y="125" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Team 2</text>
+        <text x="285" y="142" text-anchor="middle" fill="#9da5b4" font-size="9">SM + PO + Devs</text>
+        <text x="285" y="158" text-anchor="middle" fill="#7f848e" font-size="8">Iteration execution</text>
+
+        <rect x="380" y="100" width="150" height="70" rx="6" fill="rgba(86,211,100,0.1)" stroke="#56d364" stroke-width="1"/>
+        <text x="455" y="125" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Team 3 ... N</text>
+        <text x="455" y="142" text-anchor="middle" fill="#9da5b4" font-size="9">SM + PO + Devs</text>
+        <text x="455" y="158" text-anchor="middle" fill="#7f848e" font-size="8">Iteration execution</text>
+
+        <!-- System Team -->
+        <rect x="550" y="100" width="210" height="70" rx="6" fill="rgba(86,182,194,0.1)" stroke="#56b6c2" stroke-width="1"/>
+        <text x="655" y="125" text-anchor="middle" fill="#56b6c2" font-size="11" font-weight="600">System Team</text>
+        <text x="655" y="142" text-anchor="middle" fill="#9da5b4" font-size="9">Integration, CI/CD</text>
+        <text x="655" y="158" text-anchor="middle" fill="#7f848e" font-size="8">End-to-end testing</text>
+
+        <!-- Shared Services -->
+        <rect x="40" y="190" width="200" height="45" rx="6" fill="rgba(229,192,123,0.1)" stroke="#e5c07b" stroke-width="1"/>
+        <text x="140" y="215" text-anchor="middle" fill="#e5c07b" font-size="11" font-weight="600">Product Management</text>
+        <text x="140" y="228" text-anchor="middle" fill="#7f848e" font-size="9">Program Backlog, Roadmap</text>
+
+        <rect x="260" y="190" width="200" height="45" rx="6" fill="rgba(198,120,221,0.1)" stroke="#c678dd" stroke-width="1"/>
+        <text x="360" y="215" text-anchor="middle" fill="#c678dd" font-size="11" font-weight="600">System Architect</text>
+        <text x="360" y="228" text-anchor="middle" fill="#7f848e" font-size="9">Technical guidance</text>
+
+        <rect x="480" y="190" width="200" height="45" rx="6" fill="rgba(97,175,239,0.1)" stroke="#61afef" stroke-width="1"/>
+        <text x="580" y="215" text-anchor="middle" fill="#61afef" font-size="11" font-weight="600">Business Owners</text>
+        <text x="580" y="228" text-anchor="middle" fill="#7f848e" font-size="9">ROI accountability</text>
+
+        <!-- PI cadence -->
+        <text x="400" y="270" text-anchor="middle" fill="#e5c07b" font-size="12" font-weight="500">PI Cadence: 5 Iterations (8-12 weeks) → PI Planning → Next PI</text>
+      </svg>
+      <div class="diagram-caption">Agile Release Train structure — teams aligned to a common mission</div>
+    </div>
+  </div>
+
+  <!-- PI PLANNING -->
+  <div class="section" id="pi-planning">
+    <h2>PI Planning — The Heartbeat of SAFe</h2>
+    <p>Program Increment (PI) Planning is a <strong>2-day event</strong> where all teams in the ART come together to align on a shared vision and plan for the next 8-12 weeks (5 iterations).</p>
+
+    <h3>PI Planning Agenda</h3>
+    <table class="info-table">
+      <thead><tr><th>Day</th><th>Activity</th><th>Duration</th><th>Who</th></tr></thead>
+      <tbody>
+        <tr><td rowspan="5"><strong>Day 1</strong></td><td>Business Context &amp; Vision</td><td>1.5 hours</td><td>Business Owners, Product Mgmt</td></tr>
+        <tr><td>Architecture Vision &amp; Development Practices</td><td>1.5 hours</td><td>System Architect, RTE</td></tr>
+        <tr><td>Team Breakout #1 — Draft Plans</td><td>3 hours</td><td>Individual teams</td></tr>
+        <tr><td>Draft Plan Review</td><td>2 hours</td><td>All teams present</td></tr>
+        <tr><td>Management Review &amp; Problem-Solving</td><td>1 hour</td><td>RTE, Management</td></tr>
+        <tr><td rowspan="4"><strong>Day 2</strong></td><td>Planning Adjustments</td><td>1 hour</td><td>All teams</td></tr>
+        <tr><td>Team Breakout #2 — Final Plans</td><td>3 hours</td><td>Individual teams</td></tr>
+        <tr><td>Final Plan Review &amp; Risks (ROAM)</td><td>2 hours</td><td>All teams present</td></tr>
+        <tr><td>Confidence Vote &amp; PI Commitment</td><td>30 min</td><td>Everyone — fist of five</td></tr>
+      </tbody>
+    </table>
+
+    <h3>SM's Role in PI Planning</h3>
+    <ul>
+      <li><strong>Before:</strong> Help team prepare — groom features, identify dependencies, confirm capacity</li>
+      <li><strong>During:</strong> Facilitate team breakouts, help create PI objectives, identify risks, manage dependency board</li>
+      <li><strong>Confidence Vote:</strong> Facilitate the team's honest vote (fist of five: 1-5 fingers)</li>
+      <li><strong>After:</strong> Help the team execute the plan, track PI objectives, manage risks</li>
+    </ul>
+
+    <div class="info-box">
+      <strong>📌 ROAM Risk Model:</strong>
+      <ul style="margin-top:0.5rem;">
+        <li><strong>R</strong>esolved — risk is no longer a concern</li>
+        <li><strong>O</strong>wned — someone is responsible for managing it</li>
+        <li><strong>A</strong>ccepted — accepted as a known risk, no further action</li>
+        <li><strong>M</strong>itigated — actions are in place to reduce impact/probability</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SAFE ROLES -->
+  <div class="section" id="safe-roles">
+    <h2>Key SAFe Roles</h2>
+    <div class="role-grid">
+      <div class="role-card scrum-master">
+        <div class="role-icon">🛡️</div>
+        <h4>Scrum Master / Team Coach</h4>
+        <p>Same as standard Scrum SM, plus participates in ART events, Scrum of Scrums, and PI Planning.</p>
+        <ul>
+          <li>Facilitates team-level iteration events</li>
+          <li>Participates in ART sync (Scrum of Scrums)</li>
+          <li>Helps team during PI Planning breakouts</li>
+          <li>Tracks iteration and PI-level metrics</li>
+        </ul>
+      </div>
+      <div class="role-card" style="border-top-color: #e06c75;">
+        <div class="role-icon">🚂</div>
+        <h4>Release Train Engineer (RTE)</h4>
+        <p>The "Chief Scrum Master" — servant leader for the entire ART. Facilitates ART-level events and processes.</p>
+        <ul>
+          <li>Facilitates PI Planning</li>
+          <li>Runs ART Sync (Scrum of Scrums)</li>
+          <li>Manages ART-level risks and impediments</li>
+          <li>Coaches SMs across teams</li>
+          <li>Drives continuous improvement at ART level</li>
+        </ul>
+      </div>
+      <div class="role-card product-owner">
+        <div class="role-icon">📋</div>
+        <h4>Product Owner (SAFe)</h4>
+        <p>Owns the team backlog. Works with Product Management to break features into stories.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #e5c07b;">
+        <div class="role-icon">📊</div>
+        <h4>Product Management</h4>
+        <p>Owns the Program Backlog. Defines features, priorities, and roadmap at the ART level.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #56b6c2;">
+        <div class="role-icon">🏗️</div>
+        <h4>System Architect</h4>
+        <p>Provides architectural guidance across all teams in the ART. Defines nonfunctional requirements.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #c678dd;">
+        <div class="role-icon">💼</div>
+        <h4>Business Owners</h4>
+        <p>Key stakeholders with accountability for ROI. Participate in PI Planning and confidence vote.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAFE EVENTS -->
+  <div class="section" id="safe-events">
+    <h2>SAFe Events (Beyond Standard Scrum)</h2>
+    <table class="info-table">
+      <thead><tr><th>Event</th><th>Cadence</th><th>Attendees</th><th>Purpose</th><th>SM Involvement</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>PI Planning</strong></td>
+          <td>Every PI (8-12 wk)</td>
+          <td>Entire ART</td>
+          <td>Align all teams on next PI objectives</td>
+          <td>Facilitate team breakouts</td>
+        </tr>
+        <tr>
+          <td><strong>ART Sync (SoS)</strong></td>
+          <td>Weekly</td>
+          <td>SMs + RTE</td>
+          <td>Cross-team sync, dependency mgmt</td>
+          <td>Represent team, report blockers</td>
+        </tr>
+        <tr>
+          <td><strong>PO Sync</strong></td>
+          <td>Weekly</td>
+          <td>POs + Product Mgmt</td>
+          <td>Backlog alignment across teams</td>
+          <td>Attend as needed</td>
+        </tr>
+        <tr>
+          <td><strong>System Demo</strong></td>
+          <td>Every iteration</td>
+          <td>ART + Stakeholders</td>
+          <td>Demo integrated increment</td>
+          <td>Help team prepare, facilitate</td>
+        </tr>
+        <tr>
+          <td><strong>Inspect &amp; Adapt</strong></td>
+          <td>End of each PI</td>
+          <td>Entire ART</td>
+          <td>ART-level retro + problem-solving</td>
+          <td>Facilitate, bring team data</td>
+        </tr>
+        <tr>
+          <td><strong>Innovation &amp; Planning (IP)</strong></td>
+          <td>Last iteration of PI</td>
+          <td>All teams</td>
+          <td>Hackathon, learning, PI prep</td>
+          <td>Encourage team participation</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SAFE vs SCRUM -->
+  <div class="section" id="safe-vs-scrum">
+    <h2>SAFe SM vs Standard Scrum SM</h2>
+    <table class="info-table">
+      <thead><tr><th>Aspect</th><th>Standard Scrum SM</th><th>SAFe SM</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Scope</strong></td><td>Single team</td><td>Team + ART level</td></tr>
+        <tr><td><strong>Events</strong></td><td>5 Scrum events</td><td>5 Scrum + PI Planning, ART Sync, I&amp;A, System Demo</td></tr>
+        <tr><td><strong>Dependencies</strong></td><td>Minimal cross-team</td><td>Heavy cross-team dependency management</td></tr>
+        <tr><td><strong>Reports to</strong></td><td>Serves team</td><td>Serves team + works with RTE</td></tr>
+        <tr><td><strong>Planning horizon</strong></td><td>Sprint (1-4 weeks)</td><td>Sprint + PI (8-12 weeks)</td></tr>
+        <tr><td><strong>Metrics</strong></td><td>Velocity, burndown</td><td>+ PI objectives, predictability measure</td></tr>
+        <tr><td><strong>Iteration</strong></td><td>Sprint</td><td>Iteration (SAFe terminology)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SAFE TERMINOLOGY -->
+  <div class="section" id="terminology">
+    <h2>SAFe Terminology Quick Reference</h2>
+    <table class="info-table">
+      <thead><tr><th>SAFe Term</th><th>Scrum Equivalent</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Program Increment (PI)</strong></td><td>—</td><td>8-12 week planning cycle (5 iterations)</td></tr>
+        <tr><td><strong>Iteration</strong></td><td>Sprint</td><td>2-week development cycle</td></tr>
+        <tr><td><strong>Feature</strong></td><td>Epic/Large Story</td><td>Program-level functionality</td></tr>
+        <tr><td><strong>Enabler</strong></td><td>Technical Story/Spike</td><td>Technical work supporting features</td></tr>
+        <tr><td><strong>ART</strong></td><td>—</td><td>Agile Release Train (team of teams)</td></tr>
+        <tr><td><strong>RTE</strong></td><td>—</td><td>Release Train Engineer (chief SM)</td></tr>
+        <tr><td><strong>Program Backlog</strong></td><td>—</td><td>ART-level backlog of features</td></tr>
+        <tr><td><strong>Team Backlog</strong></td><td>Product Backlog</td><td>Team-level stories and tasks</td></tr>
+        <tr><td><strong>Inspect &amp; Adapt</strong></td><td>Retrospective</td><td>ART-level retro at end of PI</td></tr>
+        <tr><td><strong>IP Iteration</strong></td><td>—</td><td>Innovation and Planning iteration</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+    <a href="scrum-master-role.html" style="color: var(--text-secondary);">← SM Role</a>
+    <a href="kanban.html">Kanban &amp; Scrumban →</a>
+  </div>
+</div>
+
+<footer class="footer"><p>Scrum Master Prep — From Code to Coaching</p></footer>
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

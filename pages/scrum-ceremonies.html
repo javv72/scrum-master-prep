@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum Ceremonies (Events) | Scrum Master Prep</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><span>Scrum</span> Master Prep</div>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="agile-scrum.html">Agile Scrum</a>
+    <a href="safe-scrum.html">SAFe</a>
+    <a href="scrum-ceremonies.html" class="active">Ceremonies</a>
+    <a href="scrum-master-role.html">SM Role</a>
+    <a href="tools.html">Tools</a>
+    <a href="comparison.html">Compare</a>
+    <a href="interview-questions.html">Interview</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> / Scrum Ceremonies</div>
+
+  <h1 class="page-title">📋 Scrum <span>Ceremonies</span> (Events)</h1>
+  <p class="page-subtitle">Every Scrum event is a formal opportunity to inspect and adapt Scrum artifacts. Each event is time-boxed.</p>
+
+  <!-- OVERVIEW DIAGRAM -->
+  <div class="section" id="overview">
+    <h2>Ceremonies at a Glance</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 850 220" xmlns="http://www.w3.org/2000/svg">
+        <defs><marker id="arr" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#61afef"/></marker></defs>
+        <text x="425" y="22" text-anchor="middle" fill="#61afef" font-size="15" font-weight="700">THE SPRINT — Container for All Events</text>
+        <rect x="5" y="35" width="840" height="175" rx="12" fill="none" stroke="#3e4451" stroke-width="2" stroke-dasharray="8,4"/>
+
+        <!-- Sprint Planning -->
+        <rect x="25" y="60" width="140" height="80" rx="8" fill="rgba(97,175,239,0.12)" stroke="#61afef" stroke-width="1.5"/>
+        <text x="95" y="90" text-anchor="middle" fill="#61afef" font-size="12" font-weight="600">Sprint Planning</text>
+        <text x="95" y="108" text-anchor="middle" fill="#7f848e" font-size="10">⏱ 8h max</text>
+        <text x="95" y="125" text-anchor="middle" fill="#9da5b4" font-size="9">Why? What? How?</text>
+
+        <path d="M170 100 L200 100" stroke="#61afef" stroke-width="2" marker-end="url(#arr)"/>
+
+        <!-- Daily Scrum -->
+        <rect x="205" y="60" width="140" height="80" rx="8" fill="rgba(198,120,221,0.12)" stroke="#c678dd" stroke-width="1.5"/>
+        <text x="275" y="90" text-anchor="middle" fill="#c678dd" font-size="12" font-weight="600">Daily Scrum</text>
+        <text x="275" y="108" text-anchor="middle" fill="#7f848e" font-size="10">⏱ 15 min</text>
+        <text x="275" y="125" text-anchor="middle" fill="#9da5b4" font-size="9">Inspect + Adapt daily</text>
+
+        <path d="M350 100 L380 100" stroke="#61afef" stroke-width="2" marker-end="url(#arr)"/>
+
+        <!-- Refinement -->
+        <rect x="385" y="60" width="140" height="80" rx="8" fill="rgba(86,182,194,0.12)" stroke="#56b6c2" stroke-width="1.5"/>
+        <text x="455" y="85" text-anchor="middle" fill="#56b6c2" font-size="12" font-weight="600">Backlog</text>
+        <text x="455" y="102" text-anchor="middle" fill="#56b6c2" font-size="12" font-weight="600">Refinement</text>
+        <text x="455" y="125" text-anchor="middle" fill="#7f848e" font-size="10">≤10% capacity</text>
+
+        <path d="M530 100 L560 100" stroke="#61afef" stroke-width="2" marker-end="url(#arr)"/>
+
+        <!-- Sprint Review -->
+        <rect x="565" y="60" width="140" height="80" rx="8" fill="rgba(86,211,100,0.12)" stroke="#56d364" stroke-width="1.5"/>
+        <text x="635" y="90" text-anchor="middle" fill="#56d364" font-size="12" font-weight="600">Sprint Review</text>
+        <text x="635" y="108" text-anchor="middle" fill="#7f848e" font-size="10">⏱ 4h max</text>
+        <text x="635" y="125" text-anchor="middle" fill="#9da5b4" font-size="9">Demo + Feedback</text>
+
+        <path d="M710 100 L730 100" stroke="#61afef" stroke-width="2" marker-end="url(#arr)"/>
+
+        <!-- Retrospective -->
+        <rect x="735" y="60" width="100" height="80" rx="8" fill="rgba(224,108,117,0.12)" stroke="#e06c75" stroke-width="1.5"/>
+        <text x="785" y="90" text-anchor="middle" fill="#e06c75" font-size="11" font-weight="600">Retro</text>
+        <text x="785" y="108" text-anchor="middle" fill="#7f848e" font-size="10">⏱ 3h max</text>
+        <text x="785" y="125" text-anchor="middle" fill="#9da5b4" font-size="9">Improve</text>
+
+        <text x="425" y="195" text-anchor="middle" fill="#7f848e" font-size="11" font-style="italic">Time-boxes shown are maximums for a 4-week Sprint. Scale down proportionally.</text>
+      </svg>
+      <div class="diagram-caption">All five Scrum ceremonies within a Sprint</div>
+    </div>
+  </div>
+
+  <!-- 1. SPRINT PLANNING -->
+  <div class="section" id="sprint-planning">
+    <h2>1. Sprint Planning</h2>
+    <p>Sprint Planning initiates the Sprint by laying out the work to be performed. This plan is created by the collaborative work of the entire Scrum Team.</p>
+
+    <h3>Three Topics Addressed</h3>
+    <div class="role-grid">
+      <div class="role-card" style="border-top-color: #61afef;">
+        <h4>Topic 1: WHY is this Sprint valuable?</h4>
+        <p>The Product Owner proposes how the product could increase its value and utility. The whole Scrum Team collaborates to define a <strong>Sprint Goal</strong>.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #e5c07b;">
+        <h4>Topic 2: WHAT can be Done this Sprint?</h4>
+        <p>Developers select items from the Product Backlog to include. The team may refine items during this process, increasing understanding and confidence.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #56d364;">
+        <h4>Topic 3: HOW will the work get done?</h4>
+        <p>Developers plan the work necessary to create an Increment. This is often done by decomposing PBIs into work items of one day or less.</p>
+      </div>
+    </div>
+
+    <h3>Scrum Master's Role in Sprint Planning</h3>
+    <ul>
+      <li><strong>Facilitate</strong> the meeting — ensure all three topics are addressed</li>
+      <li><strong>Time-box</strong> — keep the event within 8 hours (4-week sprint) or proportionally less</li>
+      <li><strong>Coach</strong> the team on creating a meaningful Sprint Goal</li>
+      <li><strong>Protect</strong> the team from over-commitment — remind them of historical velocity</li>
+      <li><strong>Ensure</strong> the Product Backlog is adequately refined before planning</li>
+      <li><strong>Guide</strong> conversations if the PO and developers can't agree on scope</li>
+    </ul>
+
+    <div class="info-box tip">
+      <strong>💡 Pro Tip:</strong> A good Sprint Planning feels collaborative, not like a negotiation. If the team and PO are battling over scope, it's a sign of insufficient refinement.
+    </div>
+
+    <table class="info-table">
+      <thead><tr><th>Aspect</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Time-box</strong></td><td>8 hours max for a 4-week Sprint</td></tr>
+        <tr><td><strong>Attendees</strong></td><td>Entire Scrum Team (SM, PO, Developers)</td></tr>
+        <tr><td><strong>Input</strong></td><td>Product Backlog, previous Increment, team capacity, velocity</td></tr>
+        <tr><td><strong>Output</strong></td><td>Sprint Goal + Sprint Backlog (selected PBIs + plan)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 2. DAILY SCRUM -->
+  <div class="section" id="daily-scrum">
+    <h2>2. Daily Scrum (Stand-up)</h2>
+    <p>A 15-minute event for the <strong>Developers</strong> to inspect progress toward the Sprint Goal and adapt the Sprint Backlog as necessary.</p>
+
+    <h3>Purpose</h3>
+    <ul>
+      <li>Inspect progress toward Sprint Goal</li>
+      <li>Produce an actionable plan for the next day of work</li>
+      <li>Improve communications and identify impediments</li>
+      <li>Promote quick decision-making (eliminate other meetings)</li>
+    </ul>
+
+    <h3>Common Formats</h3>
+    <div class="role-grid">
+      <div class="role-card" style="border-top-color: #61afef;">
+        <h4>Classic 3 Questions</h4>
+        <ul>
+          <li>What did I do yesterday?</li>
+          <li>What will I do today?</li>
+          <li>Any impediments?</li>
+        </ul>
+        <p style="margin-top:0.5rem; font-size:0.85rem; color:var(--text-muted);">Note: The 2020 Scrum Guide no longer prescribes this format.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #56d364;">
+        <h4>Walk the Board</h4>
+        <ul>
+          <li>Go column by column (right to left)</li>
+          <li>Focus on tickets closest to Done first</li>
+          <li>Identify blocked items</li>
+        </ul>
+        <p style="margin-top:0.5rem; font-size:0.85rem; color:var(--text-muted);">Preferred for mature teams — focuses on flow, not individuals.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #c678dd;">
+        <h4>Sprint Goal Focus</h4>
+        <ul>
+          <li>Are we on track for the Sprint Goal?</li>
+          <li>What's the biggest risk right now?</li>
+          <li>Who needs help?</li>
+        </ul>
+        <p style="margin-top:0.5rem; font-size:0.85rem; color:var(--text-muted);">Best for goal-oriented teams — aligns with Scrum Guide 2020.</p>
+      </div>
+    </div>
+
+    <h3>Scrum Master's Role in Daily Scrum</h3>
+    <ul>
+      <li><strong>Ensure</strong> the event happens, but the <em>Developers</em> run it — SM doesn't lead it</li>
+      <li><strong>Coach</strong> the team to keep it under 15 minutes</li>
+      <li><strong>Note impediments</strong> and work to remove them after the stand-up</li>
+      <li><strong>Protect</strong> the Daily Scrum from becoming a status report to management</li>
+      <li><strong>Teach</strong> the team that outsiders may attend but don't participate</li>
+    </ul>
+
+    <div class="info-box warn">
+      <strong>⚠️ Anti-pattern:</strong> If the Daily Scrum feels like a status meeting where developers report to the SM or manager, it's broken. It should be a <em>developer-to-developer</em> synchronization event.
+    </div>
+  </div>
+
+  <!-- 3. BACKLOG REFINEMENT -->
+  <div class="section" id="refinement">
+    <h2>3. Backlog Refinement (Grooming)</h2>
+    <p>Refinement is the act of breaking down and further defining Product Backlog items into smaller, more precise items. This is an <strong>ongoing activity</strong>, not a single event.</p>
+
+    <h3>What Happens During Refinement?</h3>
+    <ul>
+      <li><strong>Decomposition:</strong> Break large epics/stories into smaller, sprint-sized items</li>
+      <li><strong>Estimation:</strong> Story points, T-shirt sizing, or relative estimation</li>
+      <li><strong>Clarification:</strong> Add acceptance criteria, discuss edge cases</li>
+      <li><strong>Ordering:</strong> PO re-prioritizes based on new information</li>
+      <li><strong>Dependency identification:</strong> Flag cross-team or external dependencies</li>
+    </ul>
+
+    <h3>Estimation Techniques</h3>
+    <table class="info-table">
+      <thead><tr><th>Technique</th><th>How It Works</th><th>Best For</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Planning Poker</strong></td><td>Each developer plays a Fibonacci card (1,2,3,5,8,13,21). Discuss outliers.</td><td>New teams, detailed estimation</td></tr>
+        <tr><td><strong>T-Shirt Sizing</strong></td><td>XS, S, M, L, XL — quick relative sizing</td><td>High-level roadmap estimation</td></tr>
+        <tr><td><strong>Dot Voting</strong></td><td>Place dots on items to indicate relative effort</td><td>Large backlogs, quick sorting</td></tr>
+        <tr><td><strong>Affinity Mapping</strong></td><td>Group similar-sized items, then assign points to groups</td><td>Bulk estimation of many items</td></tr>
+        <tr><td><strong>#NoEstimates</strong></td><td>Break everything to ~same size, count items instead</td><td>Mature teams, flow-based work</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Scrum Master's Role in Refinement</h3>
+    <ul>
+      <li><strong>Facilitate</strong> estimation sessions (e.g., run Planning Poker)</li>
+      <li><strong>Ensure</strong> refinement doesn't consume more than 10% of Sprint capacity</li>
+      <li><strong>Coach</strong> the PO on writing clear, INVEST-compliant stories</li>
+      <li><strong>Help</strong> the team identify when stories are "ready" (Definition of Ready)</li>
+      <li><strong>Track</strong> that the backlog stays 2-3 sprints ahead in readiness</li>
+    </ul>
+
+    <div class="info-box">
+      <strong>📌 INVEST Criteria for User Stories:</strong> Independent, Negotiable, Valuable, Estimable, Small, Testable
+    </div>
+  </div>
+
+  <!-- 4. SPRINT REVIEW -->
+  <div class="section" id="sprint-review">
+    <h2>4. Sprint Review</h2>
+    <p>The purpose is to inspect the outcome of the Sprint and determine future adaptations. The Scrum Team presents results to key stakeholders, and progress toward the Product Goal is discussed.</p>
+
+    <h3>What Happens?</h3>
+    <ul>
+      <li>Team <strong>demonstrates</strong> the working Increment (not slides — real software!)</li>
+      <li>Stakeholders provide <strong>feedback</strong></li>
+      <li>Product Owner discusses the state of the Product Backlog</li>
+      <li>Group collaborates on what to do next</li>
+      <li>Product Backlog may be adjusted based on new insights</li>
+    </ul>
+
+    <h3>Sprint Review vs Sprint Demo</h3>
+    <table class="info-table">
+      <thead><tr><th>Sprint Review (Correct)</th><th>Sprint Demo (Anti-pattern)</th></tr></thead>
+      <tbody>
+        <tr><td>Interactive working session</td><td>One-way presentation</td></tr>
+        <tr><td>Collaborative — stakeholders give feedback</td><td>Passive audience</td></tr>
+        <tr><td>Discuss Product Backlog and future direction</td><td>Just show what was built</td></tr>
+        <tr><td>Whole team participates</td><td>Only SM or PO presents</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Scrum Master's Role in Sprint Review</h3>
+    <ul>
+      <li><strong>Facilitate</strong> collaboration between stakeholders and team</li>
+      <li><strong>Ensure</strong> it's a working session, not a demo/presentation</li>
+      <li><strong>Coach</strong> the team to demo only "Done" items</li>
+      <li><strong>Invite</strong> relevant stakeholders and manage expectations</li>
+      <li><strong>Time-box</strong> to 4 hours max (4-week Sprint)</li>
+      <li><strong>Capture</strong> feedback and ensure it flows into the Product Backlog</li>
+    </ul>
+  </div>
+
+  <!-- 5. SPRINT RETROSPECTIVE -->
+  <div class="section" id="retrospective">
+    <h2>5. Sprint Retrospective</h2>
+    <p>The purpose is to plan ways to increase quality and effectiveness. The Scrum Team inspects how the last Sprint went regarding individuals, interactions, processes, tools, and their Definition of Done.</p>
+
+    <h3>Classic Retrospective Formats</h3>
+    <div class="role-grid">
+      <div class="role-card" style="border-top-color: #56d364;">
+        <h4>Start / Stop / Continue</h4>
+        <p>Team identifies things to start doing, stop doing, and continue doing. Simple and effective for all teams.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #61afef;">
+        <h4>Mad / Sad / Glad</h4>
+        <p>Emotional check-in: what made you mad, sad, or glad this sprint? Great for team health.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #e5c07b;">
+        <h4>4 L's: Liked / Learned / Lacked / Longed For</h4>
+        <p>Reflective and forward-looking. Encourages learning mindset.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #c678dd;">
+        <h4>Sailboat / Speedboat</h4>
+        <p>Visual metaphor: wind (what pushes us), anchors (what slows us), rocks (risks), island (goal). Fun and engaging.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #56b6c2;">
+        <h4>Starfish</h4>
+        <p>Five categories: More of, Less of, Keep doing, Start doing, Stop doing. Most granular format.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #e06c75;">
+        <h4>Timeline Retro</h4>
+        <p>Walk through the Sprint chronologically, marking highs and lows. Best after eventful sprints.</p>
+      </div>
+    </div>
+
+    <h3>Scrum Master's Role in Retrospective</h3>
+    <ul>
+      <li><strong>Facilitate</strong> — this is the SM's most important ceremony to lead well</li>
+      <li><strong>Create safety</strong> — ensure psychological safety so everyone speaks honestly</li>
+      <li><strong>Vary the format</strong> — prevent "retro fatigue" by using different techniques</li>
+      <li><strong>Drive action items</strong> — ensure at least 1-2 improvements are committed to</li>
+      <li><strong>Follow up</strong> — track previous retro action items in the next Sprint</li>
+      <li><strong>Include DoD review</strong> — team may update Definition of Done</li>
+    </ul>
+
+    <div class="info-box tip">
+      <strong>💡 Pro Tip:</strong> The most impactful retros focus on <em>one</em> improvement per Sprint. Teams that try to fix everything fix nothing. Prioritize ruthlessly.
+    </div>
+
+    <div class="info-box warn">
+      <strong>⚠️ Anti-patterns to avoid:</strong>
+      <ul style="margin-top:0.5rem;">
+        <li>Same format every Sprint → retro fatigue</li>
+        <li>No action items → waste of time</li>
+        <li>Manager in the room → people won't speak up</li>
+        <li>Blame game → destroys psychological safety</li>
+        <li>Skipping retro → "we're too busy" is the #1 sign you need one</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CEREMONIES SUMMARY TABLE -->
+  <div class="section" id="summary">
+    <h2>Quick Reference Summary</h2>
+    <table class="info-table">
+      <thead>
+        <tr>
+          <th>Ceremony</th>
+          <th>Time-box</th>
+          <th>Attendees</th>
+          <th>Key Output</th>
+          <th>SM's Primary Job</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Sprint Planning</strong></td>
+          <td>8h (4wk)</td>
+          <td>Whole Scrum Team</td>
+          <td>Sprint Goal + Sprint Backlog</td>
+          <td>Facilitate, coach on goal-setting</td>
+        </tr>
+        <tr>
+          <td><strong>Daily Scrum</strong></td>
+          <td>15 min</td>
+          <td>Developers (SM optional)</td>
+          <td>Updated plan for next 24h</td>
+          <td>Ensure it happens, remove impediments</td>
+        </tr>
+        <tr>
+          <td><strong>Refinement</strong></td>
+          <td>≤10% capacity</td>
+          <td>PO + Developers + SM</td>
+          <td>Ready PBIs for next sprint(s)</td>
+          <td>Facilitate estimation, coach PO</td>
+        </tr>
+        <tr>
+          <td><strong>Sprint Review</strong></td>
+          <td>4h (4wk)</td>
+          <td>Scrum Team + Stakeholders</td>
+          <td>Feedback, updated backlog</td>
+          <td>Facilitate collaboration, not demo</td>
+        </tr>
+        <tr>
+          <td><strong>Retrospective</strong></td>
+          <td>3h (4wk)</td>
+          <td>Scrum Team only</td>
+          <td>1-2 improvement actions</td>
+          <td>Create safety, vary format, drive action</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+    <a href="agile-scrum.html" style="color: var(--text-secondary);">← Agile &amp; Scrum</a>
+    <a href="scrum-artifacts.html">Scrum Artifacts →</a>
+  </div>
+</div>
+
+<footer class="footer"><p>Scrum Master Prep — From Code to Coaching</p></footer>
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

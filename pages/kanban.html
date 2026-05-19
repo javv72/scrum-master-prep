@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban &amp; Scrumban | Scrum Master Prep</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><span>Scrum</span> Master Prep</div>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="agile-scrum.html">Agile Scrum</a>
+    <a href="safe-scrum.html">SAFe</a>
+    <a href="scrum-ceremonies.html">Ceremonies</a>
+    <a href="scrum-master-role.html">SM Role</a>
+    <a href="tools.html">Tools</a>
+    <a href="comparison.html">Compare</a>
+    <a href="interview-questions.html">Interview</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> / Kanban &amp; Scrumban</div>
+
+  <h1 class="page-title">📊 <span>Kanban</span> &amp; Scrumban</h1>
+  <p class="page-subtitle">Kanban focuses on flow optimization without prescribed iterations. Scrumban is the hybrid approach combining Scrum's structure with Kanban's flow.</p>
+
+  <!-- KANBAN OVERVIEW -->
+  <div class="section" id="kanban-overview">
+    <h2>What is Kanban?</h2>
+    <p>Kanban (看板 — "signboard" in Japanese) originated from Toyota's manufacturing system. It was adapted for knowledge work by David J. Anderson. Unlike Scrum, Kanban has <strong>no prescribed roles, events, or time-boxes</strong>.</p>
+
+    <h3>Six Core Practices of Kanban</h3>
+    <div class="role-grid">
+      <div class="role-card" style="border-top-color: #61afef;">
+        <h4>1. Visualize the Workflow</h4>
+        <p>Use a Kanban board with columns representing stages. Every work item is a card. Make all work visible.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #e06c75;">
+        <h4>2. Limit Work in Progress (WIP)</h4>
+        <p>Set explicit limits on how many items can be in each column. This is the <strong>core constraint</strong> that drives flow.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #56d364;">
+        <h4>3. Manage Flow</h4>
+        <p>Monitor and optimize the smooth movement of items through the system. Identify bottlenecks.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #e5c07b;">
+        <h4>4. Make Policies Explicit</h4>
+        <p>Define clear rules: entry/exit criteria for each column, WIP limits, priority policies, escalation rules.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #c678dd;">
+        <h4>5. Implement Feedback Loops</h4>
+        <p>Regular cadences for review: daily standup, replenishment meeting, delivery planning, retrospective.</p>
+      </div>
+      <div class="role-card" style="border-top-color: #56b6c2;">
+        <h4>6. Improve Collaboratively, Evolve Experimentally</h4>
+        <p>Use models and scientific method to drive improvements. Small, safe experiments.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- KANBAN BOARD -->
+  <div class="section" id="kanban-board">
+    <h2>The Kanban Board</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 850 300" xmlns="http://www.w3.org/2000/svg">
+        <text x="425" y="22" text-anchor="middle" fill="#61afef" font-size="15" font-weight="700">KANBAN BOARD — Visualize Flow &amp; WIP Limits</text>
+
+        <!-- Column headers -->
+        <rect x="10" y="40" width="140" height="35" rx="6" fill="rgba(97,175,239,0.15)" stroke="#61afef" stroke-width="1"/>
+        <text x="80" y="62" text-anchor="middle" fill="#61afef" font-size="11" font-weight="600">Backlog</text>
+
+        <rect x="160" y="40" width="140" height="35" rx="6" fill="rgba(229,192,123,0.15)" stroke="#e5c07b" stroke-width="1"/>
+        <text x="230" y="55" text-anchor="middle" fill="#e5c07b" font-size="11" font-weight="600">Ready</text>
+        <text x="230" y="68" text-anchor="middle" fill="#7f848e" font-size="9">WIP: 5</text>
+
+        <rect x="310" y="40" width="140" height="35" rx="6" fill="rgba(198,120,221,0.15)" stroke="#c678dd" stroke-width="1"/>
+        <text x="380" y="55" text-anchor="middle" fill="#c678dd" font-size="11" font-weight="600">In Progress</text>
+        <text x="380" y="68" text-anchor="middle" fill="#7f848e" font-size="9">WIP: 3</text>
+
+        <rect x="460" y="40" width="140" height="35" rx="6" fill="rgba(86,182,194,0.15)" stroke="#56b6c2" stroke-width="1"/>
+        <text x="530" y="55" text-anchor="middle" fill="#56b6c2" font-size="11" font-weight="600">Review</text>
+        <text x="530" y="68" text-anchor="middle" fill="#7f848e" font-size="9">WIP: 2</text>
+
+        <rect x="610" y="40" width="120" height="35" rx="6" fill="rgba(86,211,100,0.15)" stroke="#56d364" stroke-width="1"/>
+        <text x="670" y="55" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Testing</text>
+        <text x="670" y="68" text-anchor="middle" fill="#7f848e" font-size="9">WIP: 2</text>
+
+        <rect x="740" y="40" width="100" height="35" rx="6" fill="rgba(86,211,100,0.15)" stroke="#56d364" stroke-width="1"/>
+        <text x="790" y="62" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Done</text>
+
+        <!-- Cards in columns -->
+        <!-- Backlog -->
+        <rect x="20" y="90" width="120" height="30" rx="4" fill="var(--bg-card)" stroke="#3e4451" stroke-width="1"/>
+        <text x="80" y="110" text-anchor="middle" fill="#9da5b4" font-size="9">Story A</text>
+        <rect x="20" y="125" width="120" height="30" rx="4" fill="var(--bg-card)" stroke="#3e4451" stroke-width="1"/>
+        <text x="80" y="145" text-anchor="middle" fill="#9da5b4" font-size="9">Story B</text>
+        <rect x="20" y="160" width="120" height="30" rx="4" fill="var(--bg-card)" stroke="#3e4451" stroke-width="1"/>
+        <text x="80" y="180" text-anchor="middle" fill="#9da5b4" font-size="9">Story C</text>
+
+        <!-- In Progress -->
+        <rect x="320" y="90" width="120" height="30" rx="4" fill="rgba(198,120,221,0.08)" stroke="#c678dd" stroke-width="1"/>
+        <text x="380" y="110" text-anchor="middle" fill="#c678dd" font-size="9">Story D 🔥</text>
+        <rect x="320" y="125" width="120" height="30" rx="4" fill="rgba(198,120,221,0.08)" stroke="#c678dd" stroke-width="1"/>
+        <text x="380" y="145" text-anchor="middle" fill="#c678dd" font-size="9">Story E</text>
+
+        <!-- Review -->
+        <rect x="470" y="90" width="120" height="30" rx="4" fill="rgba(86,182,194,0.08)" stroke="#56b6c2" stroke-width="1"/>
+        <text x="530" y="110" text-anchor="middle" fill="#56b6c2" font-size="9">Story F</text>
+
+        <!-- Done -->
+        <rect x="750" y="90" width="80" height="30" rx="4" fill="rgba(86,211,100,0.08)" stroke="#56d364" stroke-width="1"/>
+        <text x="790" y="110" text-anchor="middle" fill="#56d364" font-size="9">Story G ✅</text>
+
+        <!-- Flow arrow -->
+        <text x="425" y="240" text-anchor="middle" fill="#61afef" font-size="12">← Pull System: Work is PULLED, not pushed →</text>
+        <text x="425" y="265" text-anchor="middle" fill="#7f848e" font-size="10" font-style="italic">WIP limits create a pull system — new work enters only when capacity frees up</text>
+      </svg>
+      <div class="diagram-caption">A typical Kanban board with WIP limits on each column</div>
+    </div>
+  </div>
+
+  <!-- KANBAN METRICS -->
+  <div class="section" id="kanban-metrics">
+    <h2>Kanban Flow Metrics</h2>
+    <table class="info-table">
+      <thead><tr><th>Metric</th><th>Formula / Definition</th><th>Why It Matters</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Lead Time</strong></td><td>Time from request to delivery</td><td>Customer-facing delivery speed</td></tr>
+        <tr><td><strong>Cycle Time</strong></td><td>Time from work started to delivery</td><td>Team's processing speed</td></tr>
+        <tr><td><strong>Throughput</strong></td><td>Items completed per unit time</td><td>Team capacity / delivery rate</td></tr>
+        <tr><td><strong>WIP</strong></td><td>Count of items currently in progress</td><td>Overload indicator — less = faster</td></tr>
+        <tr><td><strong>WIP Age</strong></td><td>How long an in-progress item has been active</td><td>Identifies stale/blocked items</td></tr>
+        <tr><td><strong>Blocker Clustering</strong></td><td>Count of blocked items by reason</td><td>Root cause for systemic issues</td></tr>
+      </tbody>
+    </table>
+
+    <div class="info-box">
+      <strong>📌 Little's Law:</strong> <code>Lead Time = WIP / Throughput</code>. This means: to reduce lead time, either reduce WIP or increase throughput. Reducing WIP is usually easier and more effective.
+    </div>
+  </div>
+
+  <!-- SCRUMBAN -->
+  <div class="section" id="scrumban">
+    <h2>Scrumban — The Best of Both Worlds</h2>
+    <p>Scrumban combines Scrum's structure (iterations, ceremonies, roles) with Kanban's flow optimization (WIP limits, visualization, continuous flow).</p>
+
+    <h3>When to Use Scrumban</h3>
+    <ul>
+      <li>Teams transitioning from Scrum to Kanban (or vice versa)</li>
+      <li>Support/maintenance teams with unpredictable work</li>
+      <li>Teams that find pure Scrum too rigid</li>
+      <li>Projects with a mix of planned and unplanned work</li>
+    </ul>
+
+    <h3>Scrumban vs Scrum vs Kanban</h3>
+    <table class="info-table">
+      <thead><tr><th>Aspect</th><th>Scrum</th><th>Kanban</th><th>Scrumban</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Iterations</strong></td><td>Fixed sprints</td><td>Continuous flow</td><td>Optional sprints</td></tr>
+        <tr><td><strong>Roles</strong></td><td>SM, PO, Developers</td><td>No prescribed roles</td><td>SM, PO (flexible)</td></tr>
+        <tr><td><strong>WIP Limits</strong></td><td>Sprint capacity</td><td>Explicit per column</td><td>Explicit per column</td></tr>
+        <tr><td><strong>Planning</strong></td><td>Sprint Planning</td><td>On-demand replenishment</td><td>Cadence-based planning</td></tr>
+        <tr><td><strong>Board</strong></td><td>Reset each sprint</td><td>Continuous</td><td>Continuous with cadence</td></tr>
+        <tr><td><strong>Metrics</strong></td><td>Velocity, burndown</td><td>Lead time, cycle time, throughput</td><td>Both</td></tr>
+        <tr><td><strong>Estimation</strong></td><td>Story points</td><td>Optional (count items)</td><td>Optional</td></tr>
+        <tr><td><strong>Retrospective</strong></td><td>End of Sprint</td><td>Cadence-based</td><td>Cadence-based</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+    <a href="safe-scrum.html" style="color: var(--text-secondary);">← SAFe</a>
+    <a href="scrum-at-scale.html">Scrum@Scale →</a>
+  </div>
+</div>
+
+<footer class="footer"><p>Scrum Master Prep — From Code to Coaching</p></footer>
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

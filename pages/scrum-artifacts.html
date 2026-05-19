@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum Artifacts &amp; Commitments | Scrum Master Prep</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><span>Scrum</span> Master Prep</div>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="agile-scrum.html">Agile Scrum</a>
+    <a href="safe-scrum.html">SAFe</a>
+    <a href="scrum-ceremonies.html">Ceremonies</a>
+    <a href="scrum-master-role.html">SM Role</a>
+    <a href="tools.html">Tools</a>
+    <a href="comparison.html">Compare</a>
+    <a href="interview-questions.html">Interview</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> / Scrum Artifacts</div>
+
+  <h1 class="page-title">📦 Scrum <span>Artifacts</span> &amp; Commitments</h1>
+  <p class="page-subtitle">Artifacts represent work or value. Each artifact contains a commitment to ensure it provides information that enhances transparency and focus.</p>
+
+  <!-- ARTIFACT-COMMITMENT MAP -->
+  <div class="section" id="overview">
+    <h2>Artifact → Commitment Mapping</h2>
+    <div class="diagram-box">
+      <svg viewBox="0 0 800 180" xmlns="http://www.w3.org/2000/svg">
+        <defs><marker id="arr2" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#61afef"/></marker></defs>
+        <!-- Product Backlog -->
+        <rect x="20" y="30" width="220" height="55" rx="8" fill="rgba(229,192,123,0.12)" stroke="#e5c07b" stroke-width="1.5"/>
+        <text x="130" y="55" text-anchor="middle" fill="#e5c07b" font-size="13" font-weight="600">Product Backlog</text>
+        <text x="130" y="73" text-anchor="middle" fill="#7f848e" font-size="10">Ordered list of what's needed</text>
+        <path d="M130 90 L130 115" stroke="#61afef" stroke-width="2" marker-end="url(#arr2)"/>
+        <rect x="40" y="120" width="180" height="40" rx="8" fill="rgba(229,192,123,0.06)" stroke="#e5c07b" stroke-width="1" stroke-dasharray="4,2"/>
+        <text x="130" y="145" text-anchor="middle" fill="#e5c07b" font-size="11">📎 Product Goal</text>
+
+        <!-- Sprint Backlog -->
+        <rect x="290" y="30" width="220" height="55" rx="8" fill="rgba(97,175,239,0.12)" stroke="#61afef" stroke-width="1.5"/>
+        <text x="400" y="55" text-anchor="middle" fill="#61afef" font-size="13" font-weight="600">Sprint Backlog</text>
+        <text x="400" y="73" text-anchor="middle" fill="#7f848e" font-size="10">PBIs + Plan + Sprint Goal</text>
+        <path d="M400 90 L400 115" stroke="#61afef" stroke-width="2" marker-end="url(#arr2)"/>
+        <rect x="310" y="120" width="180" height="40" rx="8" fill="rgba(97,175,239,0.06)" stroke="#61afef" stroke-width="1" stroke-dasharray="4,2"/>
+        <text x="400" y="145" text-anchor="middle" fill="#61afef" font-size="11">🎯 Sprint Goal</text>
+
+        <!-- Increment -->
+        <rect x="560" y="30" width="220" height="55" rx="8" fill="rgba(86,211,100,0.12)" stroke="#56d364" stroke-width="1.5"/>
+        <text x="670" y="55" text-anchor="middle" fill="#56d364" font-size="13" font-weight="600">Increment</text>
+        <text x="670" y="73" text-anchor="middle" fill="#7f848e" font-size="10">Usable, potentially releasable</text>
+        <path d="M670 90 L670 115" stroke="#61afef" stroke-width="2" marker-end="url(#arr2)"/>
+        <rect x="580" y="120" width="180" height="40" rx="8" fill="rgba(86,211,100,0.06)" stroke="#56d364" stroke-width="1" stroke-dasharray="4,2"/>
+        <text x="670" y="145" text-anchor="middle" fill="#56d364" font-size="11">✅ Definition of Done</text>
+      </svg>
+      <div class="diagram-caption">Each artifact has a commitment that ensures transparency</div>
+    </div>
+  </div>
+
+  <!-- PRODUCT BACKLOG -->
+  <div class="section" id="product-backlog">
+    <h2>1. Product Backlog</h2>
+    <p>An emergent, ordered list of what is needed to improve the product. It is the <strong>single source of work</strong> undertaken by the Scrum Team.</p>
+
+    <h3>Characteristics</h3>
+    <ul>
+      <li><strong>Emergent:</strong> Continuously evolving — never complete</li>
+      <li><strong>Ordered:</strong> By value, risk, dependency, and learning needs</li>
+      <li><strong>Owned by PO:</strong> Product Owner is accountable for its content, availability, and ordering</li>
+      <li><strong>Refined continuously:</strong> Items are broken down, estimated, and detailed over time</li>
+    </ul>
+
+    <h3>Product Backlog Item (PBI) Types</h3>
+    <table class="info-table">
+      <thead><tr><th>Type</th><th>Description</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td><strong>User Story</strong></td><td>"As a [user], I want [feature] so that [benefit]"</td><td>As a buyer, I want to filter by price so I find affordable items</td></tr>
+        <tr><td><strong>Bug</strong></td><td>Defect in existing functionality</td><td>Login fails when password contains special characters</td></tr>
+        <tr><td><strong>Technical Story</strong></td><td>Technical improvement / enabler</td><td>Upgrade Spring Boot from 2.x to 3.x</td></tr>
+        <tr><td><strong>Spike</strong></td><td>Research / investigation (time-boxed)</td><td>Evaluate Kafka vs RabbitMQ for event streaming</td></tr>
+        <tr><td><strong>Epic</strong></td><td>Large body of work — decomposed into stories</td><td>Implement payment gateway integration</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Product Goal (Commitment)</h3>
+    <p>The Product Goal describes a future state of the product. It is the <strong>long-term objective</strong> for the Scrum Team. The Product Backlog emerges to define what will fulfill the Product Goal.</p>
+
+    <div class="info-box">
+      <strong>📌 Key Point:</strong> A Scrum Team can only pursue one Product Goal at a time. They must fulfill (or abandon) one before taking on another.
+    </div>
+  </div>
+
+  <!-- SPRINT BACKLOG -->
+  <div class="section" id="sprint-backlog">
+    <h2>2. Sprint Backlog</h2>
+    <p>The Sprint Backlog is composed of the Sprint Goal (why), the set of PBIs selected for the Sprint (what), and an actionable plan for delivering the Increment (how).</p>
+
+    <h3>Key Properties</h3>
+    <ul>
+      <li><strong>Owned by Developers:</strong> Only developers can change the Sprint Backlog during the Sprint</li>
+      <li><strong>Real-time plan:</strong> Updated throughout the Sprint as more is learned</li>
+      <li><strong>Visible:</strong> Should be transparent to the entire team at all times</li>
+      <li><strong>Protected:</strong> No one outside the team can add work that endangers the Sprint Goal</li>
+    </ul>
+
+    <h3>Sprint Goal (Commitment)</h3>
+    <p>The single objective for the Sprint. Provides coherence and focus. If the Sprint Goal becomes obsolete, the Sprint may be cancelled.</p>
+
+    <div class="info-box warn">
+      <strong>⚠️ Only the Product Owner has the authority to cancel a Sprint.</strong> A Sprint Goal becoming obsolete is the only valid reason.
+    </div>
+  </div>
+
+  <!-- INCREMENT -->
+  <div class="section" id="increment">
+    <h2>3. Increment</h2>
+    <p>An Increment is a concrete stepping stone toward the Product Goal. Each Increment is additive to all prior Increments, and the sum of all Increments forms the product.</p>
+
+    <h3>Key Properties</h3>
+    <ul>
+      <li><strong>Must be usable:</strong> In a working state, regardless of whether the PO releases it</li>
+      <li><strong>Multiple per Sprint:</strong> Increments can be delivered within a Sprint, at the Sprint Review, or throughout</li>
+      <li><strong>Additive:</strong> Each builds on all previous Increments and is thoroughly verified</li>
+      <li><strong>Release decision:</strong> Product Owner decides when/if to release — not tied to Sprint boundary</li>
+    </ul>
+
+    <h3>Definition of Done (Commitment)</h3>
+    <p>The DoD is a formal description of the state of the Increment when it meets the quality measures required for the product.</p>
+
+    <div class="collapsible-header">
+      <span>📋 Example Definition of Done</span>
+      <span class="toggle-icon">▶</span>
+    </div>
+    <div class="collapsible-body">
+      <ul>
+        <li>Code reviewed by at least one other developer</li>
+        <li>All unit tests pass (≥80% coverage)</li>
+        <li>Integration tests pass</li>
+        <li>No critical or blocker SonarQube issues</li>
+        <li>API documentation updated (Swagger)</li>
+        <li>Deployed to staging environment</li>
+        <li>Acceptance criteria met and verified</li>
+        <li>Performance benchmarks within acceptable thresholds</li>
+        <li>Accessibility standards met (WCAG 2.1 AA)</li>
+        <li>Product Owner acceptance</li>
+      </ul>
+    </div>
+
+    <div class="info-box tip">
+      <strong>💡 SM Tip:</strong> A strong DoD protects quality. If the DoD is too weak, technical debt accumulates. As SM, coach the team to strengthen it over time. Review it during retrospectives.
+    </div>
+  </div>
+
+  <!-- SM ROLE WITH ARTIFACTS -->
+  <div class="section" id="sm-artifacts">
+    <h2>Scrum Master's Role with Artifacts</h2>
+    <table class="info-table">
+      <thead><tr><th>Artifact</th><th>SM Responsibility</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Product Backlog</strong></td>
+          <td>Coach PO on effective backlog management, ensure transparency, facilitate refinement</td>
+        </tr>
+        <tr>
+          <td><strong>Sprint Backlog</strong></td>
+          <td>Ensure visibility (board is updated), protect from scope creep, help team track progress</td>
+        </tr>
+        <tr>
+          <td><strong>Increment</strong></td>
+          <td>Ensure DoD is understood and followed, coach on quality practices</td>
+        </tr>
+        <tr>
+          <td><strong>Product Goal</strong></td>
+          <td>Help PO articulate and communicate it to the team and stakeholders</td>
+        </tr>
+        <tr>
+          <td><strong>Sprint Goal</strong></td>
+          <td>Facilitate creation during planning, keep team focused on it during Sprint</td>
+        </tr>
+        <tr>
+          <td><strong>Definition of Done</strong></td>
+          <td>Coach team to improve it, ensure organizational DoD is minimum baseline</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+    <a href="scrum-ceremonies.html" style="color: var(--text-secondary);">← Ceremonies</a>
+    <a href="scrum-master-role.html">Scrum Master Role →</a>
+  </div>
+</div>
+
+<footer class="footer"><p>Scrum Master Prep — From Code to Coaching</p></footer>
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

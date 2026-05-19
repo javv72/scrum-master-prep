@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrum Master Role — Deep Dive | Scrum Master Prep</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><span>Scrum</span> Master Prep</div>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="agile-scrum.html">Agile Scrum</a>
+    <a href="safe-scrum.html">SAFe</a>
+    <a href="scrum-ceremonies.html">Ceremonies</a>
+    <a href="scrum-master-role.html" class="active">SM Role</a>
+    <a href="tools.html">Tools</a>
+    <a href="comparison.html">Compare</a>
+    <a href="interview-questions.html">Interview</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> / Scrum Master Role</div>
+
+  <h1 class="page-title">🛡️ The <span>Scrum Master</span> — Deep Dive</h1>
+  <p class="page-subtitle">The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide. A true leader who serves the Scrum Team and the larger organization.</p>
+
+  <!-- SERVANT LEADERSHIP -->
+  <div class="section" id="servant-leadership">
+    <h2>Servant Leadership — The Core Philosophy</h2>
+    <p>The Scrum Master is <strong>not</strong> a manager, project manager, or team lead. They are a <strong>servant-leader</strong> — someone who leads by serving others first.</p>
+
+    <div class="diagram-box">
+      <svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg">
+        <text x="400" y="25" text-anchor="middle" fill="#61afef" font-size="16" font-weight="700">SERVANT LEADERSHIP MODEL</text>
+        <!-- Traditional pyramid (inverted) -->
+        <text x="200" y="60" text-anchor="middle" fill="#e06c75" font-size="13" font-weight="600">❌ Traditional Hierarchy</text>
+        <polygon points="200,80 100,260 300,260" fill="rgba(224,108,117,0.08)" stroke="#e06c75" stroke-width="1.5"/>
+        <text x="200" y="120" text-anchor="middle" fill="#e06c75" font-size="11" font-weight="600">Manager</text>
+        <text x="200" y="140" text-anchor="middle" fill="#7f848e" font-size="10">Commands</text>
+        <text x="200" y="175" text-anchor="middle" fill="#9da5b4" font-size="11">Leads</text>
+        <text x="200" y="210" text-anchor="middle" fill="#9da5b4" font-size="11">Developers</text>
+        <text x="200" y="245" text-anchor="middle" fill="#9da5b4" font-size="11">Customers</text>
+
+        <!-- Servant leadership (inverted pyramid) -->
+        <text x="600" y="60" text-anchor="middle" fill="#56d364" font-size="13" font-weight="600">✅ Servant Leadership</text>
+        <polygon points="600,260 500,80 700,80" fill="rgba(86,211,100,0.08)" stroke="#56d364" stroke-width="1.5"/>
+        <text x="600" y="110" text-anchor="middle" fill="#9da5b4" font-size="11">Customers</text>
+        <text x="600" y="145" text-anchor="middle" fill="#9da5b4" font-size="11">Developers</text>
+        <text x="600" y="180" text-anchor="middle" fill="#9da5b4" font-size="11">Product Owner</text>
+        <text x="600" y="220" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Scrum Master</text>
+        <text x="600" y="240" text-anchor="middle" fill="#7f848e" font-size="10">Serves &amp; Enables</text>
+
+        <!-- Key traits -->
+        <text x="400" y="290" text-anchor="middle" fill="#e5c07b" font-size="13" font-weight="600">Key Servant-Leader Traits</text>
+        <text x="400" y="315" text-anchor="middle" fill="#9da5b4" font-size="11">Listening · Empathy · Healing · Awareness · Persuasion</text>
+        <text x="400" y="338" text-anchor="middle" fill="#9da5b4" font-size="11">Conceptualization · Foresight · Stewardship · Community Building</text>
+      </svg>
+      <div class="diagram-caption">Traditional hierarchy vs Servant Leadership — the SM supports from below</div>
+    </div>
+
+    <div class="info-box">
+      <strong>📌 The 2020 Scrum Guide says:</strong> "The Scrum Master is accountable for the Scrum Team's effectiveness. They do this by enabling the Scrum Team to improve its practices, within the Scrum framework."
+    </div>
+  </div>
+
+  <!-- 8 STANCES OF A SM -->
+  <div class="section" id="stances">
+    <h2>The 8 Stances of a Scrum Master</h2>
+    <p>Barry Overeem's model describes the different hats a Scrum Master wears depending on the situation:</p>
+
+    <div class="role-grid">
+      <div class="role-card scrum-master">
+        <div class="role-icon">🧑‍🏫</div>
+        <h4>1. Teacher</h4>
+        <p>Ensures the team understands Scrum theory, practices, rules, and values. Teaches Agile principles to the organization.</p>
+        <ul>
+          <li>Explain why ceremonies exist</li>
+          <li>Train new team members on Scrum</li>
+          <li>Educate stakeholders on Agile</li>
+        </ul>
+      </div>
+      <div class="role-card scrum-master">
+        <div class="role-icon">🧭</div>
+        <h4>2. Coach</h4>
+        <p>Coaches the team toward self-management and cross-functionality. Uses powerful questions, not answers.</p>
+        <ul>
+          <li>"What do you think the best approach is?"</li>
+          <li>"What would happen if we tried X?"</li>
+          <li>"How did that make the team feel?"</li>
+        </ul>
+      </div>
+      <div class="role-card scrum-master">
+        <div class="role-icon">🎯</div>
+        <h4>3. Facilitator</h4>
+        <p>Creates an environment where everyone can contribute. Designs and runs effective meetings.</p>
+        <ul>
+          <li>Neutral — doesn't take sides</li>
+          <li>Ensures all voices are heard</li>
+          <li>Manages time-boxes</li>
+        </ul>
+      </div>
+      <div class="role-card scrum-master">
+        <div class="role-icon">🧹</div>
+        <h4>4. Impediment Remover</h4>
+        <p>Identifies and eliminates obstacles that slow the team down. Escalates when needed.</p>
+        <ul>
+          <li>Resolve access/environment issues</li>
+          <li>Negotiate with other teams</li>
+          <li>Escalate organizational blockers</li>
+        </ul>
+      </div>
+      <div class="role-card scrum-master">
+        <div class="role-icon">🔄</div>
+        <h4>5. Change Agent</h4>
+        <p>Drives organizational change toward Agile. Challenges status quo and anti-patterns.</p>
+        <ul>
+          <li>Introduce new practices</li>
+          <li>Challenge waterfall thinking</li>
+          <li>Build Agile culture</li>
+        </ul>
+      </div>
+      <div class="role-card scrum-master">
+        <div class="role-icon">🤝</div>
+        <h4>6. Mentor</h4>
+        <p>Transfers Agile knowledge through experience sharing. Guides team members' professional growth.</p>
+        <ul>
+          <li>Share lessons from past teams</li>
+          <li>Guide career development</li>
+          <li>Model Agile behaviors</li>
+        </ul>
+      </div>
+      <div class="role-card scrum-master">
+        <div class="role-icon">🏗️</div>
+        <h4>7. Manager</h4>
+        <p>Manages the Scrum process (not the people). Responsible for Scrum adoption, removing waste, managing team health.</p>
+        <ul>
+          <li>Track team metrics</li>
+          <li>Manage Scrum process health</li>
+          <li>Shield team from disruptions</li>
+        </ul>
+      </div>
+      <div class="role-card scrum-master">
+        <div class="role-icon">🛡️</div>
+        <h4>8. Servant Leader</h4>
+        <p>The foundational stance — serves the team, PO, and organization. Puts others' needs first.</p>
+        <ul>
+          <li>Listen actively</li>
+          <li>Build trust and safety</li>
+          <li>Empower autonomy</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="info-box tip">
+      <strong>💡 Interview Gold:</strong> "Which stance do you use most?" — A mature SM adapts their stance to the situation. New teams need more Teaching; mature teams need more Coaching and Mentoring.
+    </div>
+  </div>
+
+  <!-- SM ROLE IN EACH CEREMONY -->
+  <div class="section" id="role-in-ceremonies">
+    <h2>SM's Exact Role in Each Ceremony</h2>
+
+    <h3>🔵 Sprint Planning</h3>
+    <table class="info-table">
+      <thead><tr><th>Responsibility</th><th>How To Do It</th></tr></thead>
+      <tbody>
+        <tr><td>Facilitate the event</td><td>Set agenda, time-box, ensure all 3 topics (Why/What/How) are covered</td></tr>
+        <tr><td>Coach on Sprint Goal</td><td>Guide team to create a meaningful, coherent goal — not just a list of tickets</td></tr>
+        <tr><td>Protect from over-commitment</td><td>Reference velocity history, remind of capacity (vacations, holidays)</td></tr>
+        <tr><td>Ensure readiness</td><td>Verify PBIs are refined enough before they enter Sprint Planning</td></tr>
+        <tr><td>Bridge PO-Dev gap</td><td>If PO and devs can't agree on scope, facilitate negotiation</td></tr>
+      </tbody>
+    </table>
+
+    <h3>🟣 Daily Scrum</h3>
+    <table class="info-table">
+      <thead><tr><th>Responsibility</th><th>How To Do It</th></tr></thead>
+      <tbody>
+        <tr><td>Ensure it happens</td><td>Coach the team to hold it at same time/place — but developers run it</td></tr>
+        <tr><td>Keep time-box</td><td>If it runs over 15 min regularly, coach the team on focus</td></tr>
+        <tr><td>Note impediments</td><td>Listen for blockers, track them, and resolve outside the stand-up</td></tr>
+        <tr><td>Prevent status reporting</td><td>If it feels like reporting to a manager, coach the format change</td></tr>
+        <tr><td>Teach participation</td><td>Outsiders can observe but not participate/disrupt</td></tr>
+      </tbody>
+    </table>
+
+    <h3>🟢 Sprint Review</h3>
+    <table class="info-table">
+      <thead><tr><th>Responsibility</th><th>How To Do It</th></tr></thead>
+      <tbody>
+        <tr><td>Facilitate collaboration</td><td>It's a working session — not a demo. Encourage stakeholder feedback</td></tr>
+        <tr><td>Ensure only "Done" shown</td><td>Coach team to demo only items meeting DoD</td></tr>
+        <tr><td>Manage stakeholders</td><td>Invite the right people, set expectations</td></tr>
+        <tr><td>Capture feedback</td><td>Ensure feedback flows into the Product Backlog</td></tr>
+        <tr><td>Time-box</td><td>Keep within 4 hours (4-week Sprint)</td></tr>
+      </tbody>
+    </table>
+
+    <h3>🔴 Sprint Retrospective</h3>
+    <table class="info-table">
+      <thead><tr><th>Responsibility</th><th>How To Do It</th></tr></thead>
+      <tbody>
+        <tr><td>Create safety</td><td>Set ground rules, use anonymous input, model vulnerability</td></tr>
+        <tr><td>Vary the format</td><td>Rotate: Start/Stop/Continue, Sailboat, 4 L's, Mad/Sad/Glad, etc.</td></tr>
+        <tr><td>Drive action items</td><td>Ensure 1-2 concrete improvements are committed and tracked</td></tr>
+        <tr><td>Follow up</td><td>Review previous retro actions at the start of each retro</td></tr>
+        <tr><td>Facilitate DoD review</td><td>Team may update Definition of Done based on learnings</td></tr>
+        <tr><td>Participate as team member</td><td>SM is also part of the team — share observations and growth areas</td></tr>
+      </tbody>
+    </table>
+
+    <h3>🔷 Backlog Refinement</h3>
+    <table class="info-table">
+      <thead><tr><th>Responsibility</th><th>How To Do It</th></tr></thead>
+      <tbody>
+        <tr><td>Facilitate estimation</td><td>Run Planning Poker, affinity mapping, or T-shirt sizing</td></tr>
+        <tr><td>Coach PO on stories</td><td>Ensure INVEST criteria, clear acceptance criteria</td></tr>
+        <tr><td>Manage capacity</td><td>Refinement shouldn't exceed 10% of Sprint capacity</td></tr>
+        <tr><td>Ensure "ready" state</td><td>Track Definition of Ready so items are prepared for planning</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SM SERVICE TO TEAM / PO / ORG -->
+  <div class="section" id="service-areas">
+    <h2>Three Areas of Service</h2>
+    <p>The Scrum Guide 2020 defines SM service in three dimensions:</p>
+
+    <div class="role-grid">
+      <div class="role-card" style="border-top-color: #56d364;">
+        <div class="role-icon">👨‍💻</div>
+        <h4>Service to the Scrum Team</h4>
+        <ul>
+          <li>Coaching in self-management and cross-functionality</li>
+          <li>Helping focus on creating high-value Increments that meet DoD</li>
+          <li>Causing removal of impediments to progress</li>
+          <li>Ensuring all Scrum events take place, are positive, productive, and time-boxed</li>
+        </ul>
+      </div>
+      <div class="role-card" style="border-top-color: #e5c07b;">
+        <div class="role-icon">📋</div>
+        <h4>Service to the Product Owner</h4>
+        <ul>
+          <li>Helping find techniques for effective Product Goal definition and Backlog management</li>
+          <li>Helping establish empirical product planning for a complex environment</li>
+          <li>Facilitating stakeholder collaboration as requested or needed</li>
+          <li>Helping the team understand the need for clear and concise PBIs</li>
+        </ul>
+      </div>
+      <div class="role-card" style="border-top-color: #c678dd;">
+        <div class="role-icon">🏢</div>
+        <h4>Service to the Organization</h4>
+        <ul>
+          <li>Leading, training, and coaching the organization in Scrum adoption</li>
+          <li>Planning and advising Scrum implementations within the organization</li>
+          <li>Helping employees and stakeholders understand empirical approach</li>
+          <li>Removing barriers between stakeholders and Scrum Teams</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- IMPEDIMENT MANAGEMENT -->
+  <div class="section" id="impediments">
+    <h2>Impediment Management — A Core Skill</h2>
+    <p>One of the most tangible things a SM does is remove impediments. Here's a systematic approach:</p>
+
+    <div class="diagram-box">
+      <svg viewBox="0 0 800 180" xmlns="http://www.w3.org/2000/svg">
+        <defs><marker id="arr3" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#61afef"/></marker></defs>
+        <!-- Step 1 -->
+        <rect x="10" y="40" width="140" height="70" rx="8" fill="rgba(224,108,117,0.12)" stroke="#e06c75" stroke-width="1.5"/>
+        <text x="80" y="68" text-anchor="middle" fill="#e06c75" font-size="12" font-weight="600">1. Identify</text>
+        <text x="80" y="88" text-anchor="middle" fill="#9da5b4" font-size="10">Daily Scrum, 1:1s</text>
+        <text x="80" y="100" text-anchor="middle" fill="#9da5b4" font-size="10">Observation</text>
+        <path d="M155 75 L185 75" stroke="#61afef" stroke-width="2" marker-end="url(#arr3)"/>
+
+        <!-- Step 2 -->
+        <rect x="190" y="40" width="140" height="70" rx="8" fill="rgba(229,192,123,0.12)" stroke="#e5c07b" stroke-width="1.5"/>
+        <text x="260" y="68" text-anchor="middle" fill="#e5c07b" font-size="12" font-weight="600">2. Categorize</text>
+        <text x="260" y="88" text-anchor="middle" fill="#9da5b4" font-size="10">Technical / Process</text>
+        <text x="260" y="100" text-anchor="middle" fill="#9da5b4" font-size="10">Organizational / External</text>
+        <path d="M335 75 L365 75" stroke="#61afef" stroke-width="2" marker-end="url(#arr3)"/>
+
+        <!-- Step 3 -->
+        <rect x="370" y="40" width="140" height="70" rx="8" fill="rgba(97,175,239,0.12)" stroke="#61afef" stroke-width="1.5"/>
+        <text x="440" y="68" text-anchor="middle" fill="#61afef" font-size="12" font-weight="600">3. Prioritize</text>
+        <text x="440" y="88" text-anchor="middle" fill="#9da5b4" font-size="10">Impact on Sprint Goal</text>
+        <text x="440" y="100" text-anchor="middle" fill="#9da5b4" font-size="10">Number of people blocked</text>
+        <path d="M515 75 L545 75" stroke="#61afef" stroke-width="2" marker-end="url(#arr3)"/>
+
+        <!-- Step 4 -->
+        <rect x="550" y="40" width="140" height="70" rx="8" fill="rgba(198,120,221,0.12)" stroke="#c678dd" stroke-width="1.5"/>
+        <text x="620" y="68" text-anchor="middle" fill="#c678dd" font-size="12" font-weight="600">4. Resolve / Escalate</text>
+        <text x="620" y="88" text-anchor="middle" fill="#9da5b4" font-size="10">Fix it or escalate</text>
+        <text x="620" y="100" text-anchor="middle" fill="#9da5b4" font-size="10">Track to closure</text>
+
+        <!-- Step 5 -->
+        <path d="M695 75 L720 75" stroke="#61afef" stroke-width="2" marker-end="url(#arr3)"/>
+        <rect x="725" y="40" width="65" height="70" rx="8" fill="rgba(86,211,100,0.12)" stroke="#56d364" stroke-width="1.5"/>
+        <text x="757" y="68" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">5.</text>
+        <text x="757" y="85" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Follow</text>
+        <text x="757" y="100" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Up</text>
+
+        <text x="400" y="145" text-anchor="middle" fill="#7f848e" font-size="11" font-style="italic">Maintain an impediment board or log — make it visible!</text>
+      </svg>
+      <div class="diagram-caption">Systematic impediment management process</div>
+    </div>
+
+    <h3>Common Impediment Categories</h3>
+    <table class="info-table">
+      <thead><tr><th>Category</th><th>Examples</th><th>SM Action</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Technical</strong></td><td>CI/CD broken, environment down, dependency issues</td><td>Coordinate with DevOps, escalate to infra team</td></tr>
+        <tr><td><strong>Process</strong></td><td>Too many meetings, unclear DoD, handoff delays</td><td>Facilitate process improvement in retro</td></tr>
+        <tr><td><strong>Organizational</strong></td><td>Shared resources, management interference, policies</td><td>Coach management, escalate with data</td></tr>
+        <tr><td><strong>People</strong></td><td>Conflicts, skill gaps, low morale</td><td>Mediate, arrange training, build team trust</td></tr>
+        <tr><td><strong>External</strong></td><td>Third-party API delays, vendor issues, regulatory</td><td>Escalate, create contingency plans</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SM DAY IN THE LIFE -->
+  <div class="section" id="day-in-life">
+    <h2>A Day in the Life of a Scrum Master</h2>
+    <div class="ceremony-timeline">
+      <div class="ceremony-item">
+        <div class="ceremony-dot">☀️</div>
+        <div class="ceremony-content">
+          <h4>8:30 AM — Morning Check</h4>
+          <p>Review board, check for blocked items, prepare for Daily Scrum. Check impediment log for updates.</p>
+        </div>
+      </div>
+      <div class="ceremony-item">
+        <div class="ceremony-dot">🔄</div>
+        <div class="ceremony-content">
+          <h4>9:00 AM — Daily Scrum</h4>
+          <p>Observe (don't lead), note impediments, ensure 15-min time-box. Developers synchronize.</p>
+        </div>
+      </div>
+      <div class="ceremony-item">
+        <div class="ceremony-dot">🧹</div>
+        <div class="ceremony-content">
+          <h4>9:30 AM — Impediment Resolution</h4>
+          <p>Follow up on blockers identified in stand-up. Schedule calls, send emails, unblock the team.</p>
+        </div>
+      </div>
+      <div class="ceremony-item">
+        <div class="ceremony-dot">🤝</div>
+        <div class="ceremony-content">
+          <h4>11:00 AM — 1:1 with Product Owner</h4>
+          <p>Discuss backlog health, upcoming priorities, stakeholder management, refinement prep.</p>
+        </div>
+      </div>
+      <div class="ceremony-item">
+        <div class="ceremony-dot">📋</div>
+        <div class="ceremony-content">
+          <h4>2:00 PM — Backlog Refinement</h4>
+          <p>Facilitate story discussion, estimation (Planning Poker), acceptance criteria review.</p>
+        </div>
+      </div>
+      <div class="ceremony-item">
+        <div class="ceremony-dot">📈</div>
+        <div class="ceremony-content">
+          <h4>3:30 PM — Metrics &amp; Reporting</h4>
+          <p>Update burndown chart, track velocity trends, prepare Sprint Review data.</p>
+        </div>
+      </div>
+      <div class="ceremony-item">
+        <div class="ceremony-dot">🏢</div>
+        <div class="ceremony-content">
+          <h4>4:00 PM — Scrum of Scrums / Community</h4>
+          <p>Sync with other SMs, share patterns, discuss cross-team dependencies.</p>
+        </div>
+      </div>
+      <div class="ceremony-item">
+        <div class="ceremony-dot">📚</div>
+        <div class="ceremony-content">
+          <h4>4:30 PM — Learning &amp; Prep</h4>
+          <p>Read Agile articles, prepare retrospective format, plan next facilitation techniques.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ANTI-PATTERNS -->
+  <div class="section" id="anti-patterns">
+    <h2>Scrum Master Anti-Patterns</h2>
+    <p>Things a SM should <strong>never</strong> do:</p>
+
+    <table class="info-table">
+      <thead><tr><th>Anti-Pattern</th><th>Why It's Bad</th><th>What To Do Instead</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Assigning tasks</strong></td>
+          <td>Destroys self-management</td>
+          <td>Let developers pull work and self-organize</td>
+        </tr>
+        <tr>
+          <td><strong>Making technical decisions</strong></td>
+          <td>Undermines dev team ownership</td>
+          <td>Ask coaching questions, facilitate discussion</td>
+        </tr>
+        <tr>
+          <td><strong>Being a "secretary"</strong></td>
+          <td>SM becomes overhead, not value-add</td>
+          <td>Facilitate and coach, don't just take notes and book rooms</td>
+        </tr>
+        <tr>
+          <td><strong>Reporting to management</strong></td>
+          <td>Creates surveillance culture, breaks trust</td>
+          <td>Teach management to attend Sprint Review</td>
+        </tr>
+        <tr>
+          <td><strong>Leading Daily Scrum</strong></td>
+          <td>It's the developers' event</td>
+          <td>Coach the team to run it themselves</td>
+        </tr>
+        <tr>
+          <td><strong>Saying "yes" to everything</strong></td>
+          <td>Team becomes overloaded</td>
+          <td>Protect Sprint scope, negotiate with stakeholders</td>
+        </tr>
+        <tr>
+          <td><strong>Solving all problems</strong></td>
+          <td>Team never learns to self-manage</td>
+          <td>Ask "What have you tried?" before jumping in</td>
+        </tr>
+        <tr>
+          <td><strong>Skipping retrospectives</strong></td>
+          <td>Continuous improvement stops</td>
+          <td>Retro is the most important ceremony — never skip it</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SM MATURITY MODEL -->
+  <div class="section" id="maturity">
+    <h2>SM Maturity Model</h2>
+    <p>How the SM role evolves as you and the team grow:</p>
+
+    <div class="diagram-box">
+      <svg viewBox="0 0 800 250" xmlns="http://www.w3.org/2000/svg">
+        <!-- Level 1 -->
+        <rect x="10" y="40" width="180" height="90" rx="8" fill="rgba(86,211,100,0.1)" stroke="#56d364" stroke-width="1.5"/>
+        <text x="100" y="65" text-anchor="middle" fill="#56d364" font-size="13" font-weight="600">Level 1: Process Police</text>
+        <text x="100" y="85" text-anchor="middle" fill="#9da5b4" font-size="10">Ensures Scrum events happen</text>
+        <text x="100" y="100" text-anchor="middle" fill="#9da5b4" font-size="10">Follows Scrum Guide literally</text>
+        <text x="100" y="115" text-anchor="middle" fill="#7f848e" font-size="9">Months 1-6</text>
+
+        <!-- Arrow -->
+        <text x="205" y="90" fill="#61afef" font-size="20">→</text>
+
+        <!-- Level 2 -->
+        <rect x="220" y="40" width="180" height="90" rx="8" fill="rgba(97,175,239,0.1)" stroke="#61afef" stroke-width="1.5"/>
+        <text x="310" y="65" text-anchor="middle" fill="#61afef" font-size="13" font-weight="600">Level 2: Team Coach</text>
+        <text x="310" y="85" text-anchor="middle" fill="#9da5b4" font-size="10">Coaches self-management</text>
+        <text x="310" y="100" text-anchor="middle" fill="#9da5b4" font-size="10">Removes impediments proactively</text>
+        <text x="310" y="115" text-anchor="middle" fill="#7f848e" font-size="9">Months 6-18</text>
+
+        <text x="415" y="90" fill="#61afef" font-size="20">→</text>
+
+        <!-- Level 3 -->
+        <rect x="430" y="40" width="180" height="90" rx="8" fill="rgba(229,192,123,0.1)" stroke="#e5c07b" stroke-width="1.5"/>
+        <text x="520" y="65" text-anchor="middle" fill="#e5c07b" font-size="13" font-weight="600">Level 3: Org Change Agent</text>
+        <text x="520" y="85" text-anchor="middle" fill="#9da5b4" font-size="10">Drives organizational agility</text>
+        <text x="520" y="100" text-anchor="middle" fill="#9da5b4" font-size="10">Coaches multiple teams</text>
+        <text x="520" y="115" text-anchor="middle" fill="#7f848e" font-size="9">Years 1.5-3</text>
+
+        <text x="625" y="90" fill="#61afef" font-size="20">→</text>
+
+        <!-- Level 4 -->
+        <rect x="640" y="40" width="150" height="90" rx="8" fill="rgba(198,120,221,0.1)" stroke="#c678dd" stroke-width="1.5"/>
+        <text x="715" y="65" text-anchor="middle" fill="#c678dd" font-size="13" font-weight="600">Level 4: Enterprise</text>
+        <text x="715" y="85" text-anchor="middle" fill="#9da5b4" font-size="10">RTE / Agile Coach</text>
+        <text x="715" y="100" text-anchor="middle" fill="#9da5b4" font-size="10">Systemic thinking</text>
+        <text x="715" y="115" text-anchor="middle" fill="#7f848e" font-size="9">Years 3+</text>
+
+        <!-- Growth line -->
+        <line x1="50" y1="170" x2="750" y2="170" stroke="#3e4451" stroke-width="1"/>
+        <line x1="50" y1="170" x2="750" y2="150" stroke="#61afef" stroke-width="2" stroke-dasharray="6,3"/>
+        <text x="400" y="200" text-anchor="middle" fill="#7f848e" font-size="11">Impact on Organization →</text>
+        <text x="50" y="230" text-anchor="start" fill="#56d364" font-size="10">Team-level impact</text>
+        <text x="650" y="230" text-anchor="start" fill="#c678dd" font-size="10">Enterprise-level impact</text>
+      </svg>
+      <div class="diagram-caption">SM maturity progression — from process to enterprise impact</div>
+    </div>
+  </div>
+
+  <!-- SM vs PM vs TECH LEAD -->
+  <div class="section" id="comparison">
+    <h2>SM vs Project Manager vs Tech Lead</h2>
+    <table class="info-table">
+      <thead><tr><th>Aspect</th><th>Scrum Master</th><th>Project Manager</th><th>Tech Lead</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Authority</strong></td><td>Influence, no authority</td><td>Direct authority over project</td><td>Technical authority</td></tr>
+        <tr><td><strong>Focus</strong></td><td>Process, people, improvement</td><td>Scope, timeline, budget</td><td>Architecture, code quality</td></tr>
+        <tr><td><strong>Plans</strong></td><td>Facilitates Sprint Planning</td><td>Creates project plan</td><td>Creates technical design</td></tr>
+        <tr><td><strong>Assigns work</strong></td><td>Never — team self-manages</td><td>Yes — assigns tasks</td><td>May suggest assignments</td></tr>
+        <tr><td><strong>Reports to</strong></td><td>Serves the team</td><td>Sponsors/stakeholders</td><td>Engineering management</td></tr>
+        <tr><td><strong>Risk mgmt</strong></td><td>Makes risks transparent</td><td>Manages risk register</td><td>Manages technical risk</td></tr>
+        <tr><td><strong>Success metric</strong></td><td>Team happiness &amp; velocity</td><td>On-time, on-budget delivery</td><td>System quality &amp; performance</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- DEVELOPER TO SM TRANSITION TIPS -->
+  <div class="section" id="transition">
+    <h2>Developer → Scrum Master: Transition Tips</h2>
+    <div class="role-grid">
+      <div class="role-card" style="border-top-color: #56d364;">
+        <h4>✅ Do</h4>
+        <ul>
+          <li>Practice active listening (80% listen, 20% speak)</li>
+          <li>Ask powerful questions instead of giving answers</li>
+          <li>Study facilitation techniques</li>
+          <li>Build relationships across the org</li>
+          <li>Get certified (PSM I or CSM)</li>
+          <li>Read: Scrum Guide, "Coaching Agile Teams"</li>
+          <li>Practice conflict resolution</li>
+        </ul>
+      </div>
+      <div class="role-card" style="border-top-color: #e06c75;">
+        <h4>❌ Don't</h4>
+        <ul>
+          <li>Don't jump in to write code</li>
+          <li>Don't dictate technical solutions</li>
+          <li>Don't become a "Jira admin"</li>
+          <li>Don't report individual performance</li>
+          <li>Don't control the team's decisions</li>
+          <li>Don't skip learning soft skills</li>
+          <li>Don't think it's a "lesser" role</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="info-box purple">
+      <strong>🎯 Your Superpower as a Dev-turned-SM:</strong> You understand technical debt, build pipelines, architecture decisions, and estimation challenges at a visceral level. Use this empathy to build trust and shield the team — but resist the urge to solve technical problems yourself.
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+    <a href="scrum-artifacts.html" style="color: var(--text-secondary);">← Artifacts</a>
+    <a href="scrum-roles.html">All Scrum Roles →</a>
+  </div>
+</div>
+
+<footer class="footer"><p>Scrum Master Prep — From Code to Coaching</p></footer>
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

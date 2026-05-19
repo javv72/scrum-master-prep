@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agile Metrics &amp; Reporting | Scrum Master Prep</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><span>Scrum</span> Master Prep</div>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="agile-scrum.html">Agile Scrum</a>
+    <a href="safe-scrum.html">SAFe</a>
+    <a href="scrum-ceremonies.html">Ceremonies</a>
+    <a href="scrum-master-role.html">SM Role</a>
+    <a href="tools.html">Tools</a>
+    <a href="comparison.html">Compare</a>
+    <a href="interview-questions.html">Interview</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> / Agile Metrics &amp; Reporting</div>
+
+  <h1 class="page-title">📈 Agile <span>Metrics</span> &amp; Reporting</h1>
+  <p class="page-subtitle">Metrics drive transparency, not surveillance. A Scrum Master uses metrics to help the team improve, forecast better, and communicate with stakeholders.</p>
+
+  <!-- SCRUM METRICS -->
+  <div class="section" id="scrum-metrics">
+    <h2>Core Scrum Metrics</h2>
+
+    <table class="info-table">
+      <thead><tr><th>Metric</th><th>What It Measures</th><th>How to Use It</th><th>Anti-pattern</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Velocity</strong></td>
+          <td>Story points completed per Sprint</td>
+          <td>Forecasting capacity for future Sprints. Use 3-Sprint rolling average.</td>
+          <td>Comparing teams, punishing low velocity, gaming points</td>
+        </tr>
+        <tr>
+          <td><strong>Sprint Burndown</strong></td>
+          <td>Remaining work in the Sprint over time</td>
+          <td>Daily visibility into Sprint progress. Spot scope creep (line goes up).</td>
+          <td>Using it to pressure the team</td>
+        </tr>
+        <tr>
+          <td><strong>Sprint Burnup</strong></td>
+          <td>Work completed vs total scope over time</td>
+          <td>Shows both progress AND scope changes. Better than burndown for visibility.</td>
+          <td>Ignoring scope line increases</td>
+        </tr>
+        <tr>
+          <td><strong>Sprint Goal Success Rate</strong></td>
+          <td>% of Sprints where Sprint Goal is achieved</td>
+          <td>True measure of delivery health. Should be 80%+.</td>
+          <td>Setting vague goals to always "succeed"</td>
+        </tr>
+        <tr>
+          <td><strong>Escaped Defects</strong></td>
+          <td>Bugs found in production after Sprint</td>
+          <td>Quality indicator. Trend should decrease. Signals DoD effectiveness.</td>
+          <td>Blaming individuals for defects</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- FLOW METRICS -->
+  <div class="section" id="flow-metrics">
+    <h2>Flow Metrics (Kanban &amp; Advanced Scrum)</h2>
+
+    <div class="diagram-box">
+      <svg viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg">
+        <text x="400" y="22" text-anchor="middle" fill="#61afef" font-size="15" font-weight="700">FLOW METRICS VISUALIZED</text>
+
+        <!-- Timeline -->
+        <line x1="50" y1="100" x2="750" y2="100" stroke="#3e4451" stroke-width="2"/>
+
+        <!-- Lead Time -->
+        <rect x="100" y="50" width="500" height="20" rx="4" fill="rgba(229,192,123,0.15)" stroke="#e5c07b" stroke-width="1"/>
+        <text x="350" y="64" text-anchor="middle" fill="#e5c07b" font-size="10" font-weight="600">Lead Time (request → delivery)</text>
+
+        <!-- Cycle Time -->
+        <rect x="250" y="80" width="300" height="20" rx="4" fill="rgba(97,175,239,0.15)" stroke="#61afef" stroke-width="1"/>
+        <text x="400" y="94" text-anchor="middle" fill="#61afef" font-size="10" font-weight="600">Cycle Time (started → delivery)</text>
+
+        <!-- Markers -->
+        <line x1="100" y1="110" x2="100" y2="130" stroke="#e5c07b" stroke-width="2"/>
+        <text x="100" y="145" text-anchor="middle" fill="#e5c07b" font-size="9">Request</text>
+        <text x="100" y="158" text-anchor="middle" fill="#e5c07b" font-size="9">Created</text>
+
+        <line x1="250" y1="110" x2="250" y2="130" stroke="#61afef" stroke-width="2"/>
+        <text x="250" y="145" text-anchor="middle" fill="#61afef" font-size="9">Work</text>
+        <text x="250" y="158" text-anchor="middle" fill="#61afef" font-size="9">Started</text>
+
+        <line x1="550" y1="110" x2="550" y2="130" stroke="#56d364" stroke-width="2"/>
+        <text x="550" y="145" text-anchor="middle" fill="#56d364" font-size="9">Work</text>
+        <text x="550" y="158" text-anchor="middle" fill="#56d364" font-size="9">Completed</text>
+
+        <line x1="600" y1="110" x2="600" y2="130" stroke="#c678dd" stroke-width="2"/>
+        <text x="600" y="145" text-anchor="middle" fill="#c678dd" font-size="9">Delivered</text>
+        <text x="600" y="158" text-anchor="middle" fill="#c678dd" font-size="9">to Customer</text>
+
+        <text x="400" y="190" text-anchor="middle" fill="#7f848e" font-size="10" font-style="italic">Lead Time = wait time + cycle time + deployment time</text>
+      </svg>
+      <div class="diagram-caption">Lead Time vs Cycle Time — the most important flow metrics</div>
+    </div>
+
+    <table class="info-table">
+      <thead><tr><th>Metric</th><th>Definition</th><th>Target</th><th>SM Action</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Lead Time</strong></td>
+          <td>Time from item creation to delivery</td>
+          <td>Reduce over time</td>
+          <td>Improve refinement pipeline, reduce wait states</td>
+        </tr>
+        <tr>
+          <td><strong>Cycle Time</strong></td>
+          <td>Time from work started to done</td>
+          <td>Reduce and stabilize</td>
+          <td>Reduce WIP, improve flow, remove blockers</td>
+        </tr>
+        <tr>
+          <td><strong>Throughput</strong></td>
+          <td>Items completed per time period</td>
+          <td>Stable or increasing</td>
+          <td>Use for probabilistic forecasting</td>
+        </tr>
+        <tr>
+          <td><strong>WIP</strong></td>
+          <td>Items currently in progress</td>
+          <td>Within limits</td>
+          <td>Enforce WIP limits, coach on finishing before starting</td>
+        </tr>
+        <tr>
+          <td><strong>WIP Age</strong></td>
+          <td>How long an item has been in progress</td>
+          <td>Below 85th percentile</td>
+          <td>Flag aging items in Daily Scrum</td>
+        </tr>
+        <tr>
+          <td><strong>Flow Efficiency</strong></td>
+          <td>Active time / Total time × 100%</td>
+          <td>>25% is good</td>
+          <td>Reduce wait states (approvals, handoffs)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="info-box">
+      <strong>📌 Little's Law:</strong> <code>Avg Cycle Time = Avg WIP / Avg Throughput</code><br>
+      This means: reducing WIP is the <strong>fastest way</strong> to reduce cycle time. "Stop starting, start finishing."
+    </div>
+  </div>
+
+  <!-- CHARTS & REPORTS -->
+  <div class="section" id="charts">
+    <h2>Essential Charts for a Scrum Master</h2>
+
+    <div class="role-grid">
+      <div class="role-card" style="border-top-color: #61afef;">
+        <h4>📉 Sprint Burndown Chart</h4>
+        <p><strong>What:</strong> Remaining work (y-axis) vs Sprint days (x-axis). Ideal line slopes down to zero.</p>
+        <p><strong>Signals:</strong></p>
+        <ul>
+          <li>Line above ideal → behind schedule</li>
+          <li>Line goes up → scope added</li>
+          <li>Flat line → blocked or inactive</li>
+          <li>Cliff at end → last-minute rush (anti-pattern)</li>
+        </ul>
+      </div>
+      <div class="role-card" style="border-top-color: #56d364;">
+        <h4>📈 Velocity Chart</h4>
+        <p><strong>What:</strong> Story points completed per Sprint over time. Bar chart.</p>
+        <p><strong>Signals:</strong></p>
+        <ul>
+          <li>Stable velocity → predictable team</li>
+          <li>Increasing → team maturing or inflating points</li>
+          <li>Decreasing → check for impediments, burnout, team changes</li>
+          <li>Erratic → estimation issues, scope variance</li>
+        </ul>
+      </div>
+      <div class="role-card" style="border-top-color: #e5c07b;">
+        <h4>📊 Cumulative Flow Diagram (CFD)</h4>
+        <p><strong>What:</strong> Stacked area chart showing items in each state over time.</p>
+        <p><strong>Signals:</strong></p>
+        <ul>
+          <li>Widening bands → bottleneck in that state</li>
+          <li>Flat "Done" band → no delivery happening</li>
+          <li>Smooth, parallel bands → healthy flow</li>
+          <li>Vertical distance = WIP; horizontal distance = lead time</li>
+        </ul>
+      </div>
+      <div class="role-card" style="border-top-color: #c678dd;">
+        <h4>🔵 Cycle Time Scatter Plot</h4>
+        <p><strong>What:</strong> Each dot = one item. X-axis = completion date, Y-axis = cycle time.</p>
+        <p><strong>Signals:</strong></p>
+        <ul>
+          <li>Outliers above → items took unusually long (investigate)</li>
+          <li>Trend line going down → improving flow</li>
+          <li>Use 50th/85th/95th percentile lines for SLA forecasting</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAFE METRICS -->
+  <div class="section" id="safe-metrics">
+    <h2>SAFe-Specific Metrics</h2>
+    <table class="info-table">
+      <thead><tr><th>Metric</th><th>What It Measures</th><th>Target</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>PI Predictability</strong></td>
+          <td>Actual BV / Planned BV × 100%</td>
+          <td>80-100% (consistently)</td>
+        </tr>
+        <tr>
+          <td><strong>Team Iteration Velocity</strong></td>
+          <td>Story points per iteration</td>
+          <td>Stable, used for planning</td>
+        </tr>
+        <tr>
+          <td><strong>Feature Cycle Time</strong></td>
+          <td>Time from feature start to deployment</td>
+          <td>Decreasing over PIs</td>
+        </tr>
+        <tr>
+          <td><strong>ART Flow Metrics</strong></td>
+          <td>Flow distribution, velocity, time, load, efficiency, predictability</td>
+          <td>Balanced across work types</td>
+        </tr>
+        <tr>
+          <td><strong>Innovation Rate</strong></td>
+          <td>% capacity spent on new features vs maintenance/tech debt</td>
+          <td>Target >60% on new features</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- METRICS ANTI-PATTERNS -->
+  <div class="section" id="anti-patterns">
+    <h2>Metrics Anti-Patterns — What NOT to Do</h2>
+    <table class="info-table">
+      <thead><tr><th>Anti-Pattern</th><th>Why It's Harmful</th><th>What To Do Instead</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Comparing velocity across teams</strong></td>
+          <td>Story points are team-relative; each team calibrates differently</td>
+          <td>Compare each team to its own baseline</td>
+        </tr>
+        <tr>
+          <td><strong>Using velocity as a performance metric</strong></td>
+          <td>Teams will inflate points, gaming the system</td>
+          <td>Use velocity only for forecasting</td>
+        </tr>
+        <tr>
+          <td><strong>Tracking individual developer metrics</strong></td>
+          <td>Destroys collaboration, creates competition</td>
+          <td>Track team-level metrics only</td>
+        </tr>
+        <tr>
+          <td><strong>Vanity metrics (lines of code, PRs merged)</strong></td>
+          <td>Don't correlate with value delivered</td>
+          <td>Focus on outcomes: customer satisfaction, business value</td>
+        </tr>
+        <tr>
+          <td><strong>Too many metrics</strong></td>
+          <td>Analysis paralysis, metrics lose meaning</td>
+          <td>Pick 3-5 key metrics and focus on those</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="info-box tip">
+      <strong>💡 Golden Rule of Agile Metrics:</strong> Use metrics to <em>start conversations</em>, not to <em>draw conclusions</em>. A metric is a signal — dig deeper to understand the context before acting on it.
+    </div>
+  </div>
+
+  <!-- SM DASHBOARD -->
+  <div class="section" id="dashboard">
+    <h2>Recommended SM Dashboard</h2>
+    <p>The essential metrics a Scrum Master should track and display:</p>
+
+    <div class="role-grid">
+      <div class="role-card" style="border-top-color: #61afef;">
+        <h4>Sprint Health</h4>
+        <ul>
+          <li>Sprint burndown / burnup</li>
+          <li>Sprint Goal status (on track / at risk / off track)</li>
+          <li>Blocked items count</li>
+          <li>Scope changes this Sprint</li>
+        </ul>
+      </div>
+      <div class="role-card" style="border-top-color: #56d364;">
+        <h4>Team Trends</h4>
+        <ul>
+          <li>Velocity (last 6 Sprints)</li>
+          <li>Sprint Goal achievement rate</li>
+          <li>Average cycle time trend</li>
+          <li>Escaped defects trend</li>
+        </ul>
+      </div>
+      <div class="role-card" style="border-top-color: #e5c07b;">
+        <h4>Improvement</h4>
+        <ul>
+          <li>Retro action items (completed vs pending)</li>
+          <li>Impediment resolution time</li>
+          <li>Team happiness index (from health checks)</li>
+          <li>DoD evolution over time</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+    <a href="tools.html" style="color: var(--text-secondary);">← Tools</a>
+    <a href="comparison.html">Comparison →</a>
+  </div>
+</div>
+
+<footer class="footer"><p>Scrum Master Prep — From Code to Coaching</p></footer>
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

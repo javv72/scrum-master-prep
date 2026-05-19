@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Scrum Roles | Scrum Master Prep</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"><span>Scrum</span> Master Prep</div>
+  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="agile-scrum.html">Agile Scrum</a>
+    <a href="safe-scrum.html">SAFe</a>
+    <a href="scrum-ceremonies.html">Ceremonies</a>
+    <a href="scrum-master-role.html">SM Role</a>
+    <a href="tools.html">Tools</a>
+    <a href="comparison.html">Compare</a>
+    <a href="interview-questions.html">Interview</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="breadcrumb"><a href="../index.html">Home</a> / All Scrum Roles</div>
+
+  <h1 class="page-title">👥 All <span>Scrum Roles</span></h1>
+  <p class="page-subtitle">Understanding every role and their interactions is essential for a Scrum Master. Here's a deep dive into each role, their accountabilities, and how the SM interacts with them.</p>
+
+  <!-- SCRUM TEAM OVERVIEW -->
+  <div class="section" id="overview">
+    <h2>The Scrum Team</h2>
+    <p>The Scrum Guide 2020 defines a single, cohesive <strong>Scrum Team</strong> with no sub-teams or hierarchies. It consists of exactly one Scrum Master, one Product Owner, and Developers. Typically 10 or fewer people.</p>
+
+    <div class="diagram-box">
+      <svg viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg">
+        <text x="350" y="22" text-anchor="middle" fill="#61afef" font-size="15" font-weight="700">THE SCRUM TEAM — One Unit, No Hierarchies</text>
+        <!-- Outer circle -->
+        <circle cx="350" cy="160" r="120" fill="none" stroke="#3e4451" stroke-width="2" stroke-dasharray="6,3"/>
+        <text x="350" y="270" text-anchor="middle" fill="#7f848e" font-size="10">Scrum Team — Self-managing, Cross-functional</text>
+
+        <!-- SM -->
+        <circle cx="230" cy="120" r="45" fill="rgba(86,211,100,0.1)" stroke="#56d364" stroke-width="1.5"/>
+        <text x="230" y="112" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Scrum</text>
+        <text x="230" y="128" text-anchor="middle" fill="#56d364" font-size="11" font-weight="600">Master</text>
+        <text x="230" y="145" text-anchor="middle" fill="#7f848e" font-size="8">🛡️ Serves</text>
+
+        <!-- PO -->
+        <circle cx="470" cy="120" r="45" fill="rgba(229,192,123,0.1)" stroke="#e5c07b" stroke-width="1.5"/>
+        <text x="470" y="112" text-anchor="middle" fill="#e5c07b" font-size="11" font-weight="600">Product</text>
+        <text x="470" y="128" text-anchor="middle" fill="#e5c07b" font-size="11" font-weight="600">Owner</text>
+        <text x="470" y="145" text-anchor="middle" fill="#7f848e" font-size="8">📋 Maximizes Value</text>
+
+        <!-- Developers -->
+        <circle cx="350" cy="200" r="50" fill="rgba(198,120,221,0.1)" stroke="#c678dd" stroke-width="1.5"/>
+        <text x="350" y="195" text-anchor="middle" fill="#c678dd" font-size="11" font-weight="600">Developers</text>
+        <text x="350" y="212" text-anchor="middle" fill="#7f848e" font-size="8">👨‍💻 Creates Increment</text>
+
+        <!-- Bidirectional lines -->
+        <line x1="270" y1="140" x2="310" y2="175" stroke="#3e4451" stroke-width="1" stroke-dasharray="3,2"/>
+        <line x1="430" y1="140" x2="390" y2="175" stroke="#3e4451" stroke-width="1" stroke-dasharray="3,2"/>
+        <line x1="275" y1="120" x2="425" y2="120" stroke="#3e4451" stroke-width="1" stroke-dasharray="3,2"/>
+      </svg>
+      <div class="diagram-caption">The three accountabilities within a Scrum Team</div>
+    </div>
+  </div>
+
+  <!-- PRODUCT OWNER DEEP DIVE -->
+  <div class="section" id="product-owner">
+    <h2>Product Owner — Deep Dive</h2>
+
+    <div class="role-card product-owner" style="margin-bottom:1rem;">
+      <div class="role-icon">📋</div>
+      <h4>Accountabilities</h4>
+      <ul>
+        <li>Maximizing the value of the product resulting from the Scrum Team's work</li>
+        <li>Developing and explicitly communicating the <strong>Product Goal</strong></li>
+        <li>Creating and clearly communicating <strong>Product Backlog items</strong></li>
+        <li><strong>Ordering</strong> Product Backlog items</li>
+        <li>Ensuring the Product Backlog is <strong>transparent, visible, and understood</strong></li>
+      </ul>
+    </div>
+
+    <h3>PO Characteristics of Success</h3>
+    <ul>
+      <li><strong>Decisive:</strong> Can make priority decisions without committee</li>
+      <li><strong>Available:</strong> Present for refinement, planning, and answering questions during Sprint</li>
+      <li><strong>Visionary:</strong> Understands the product direction and communicates it clearly</li>
+      <li><strong>Empowered:</strong> Organization respects their ordering decisions</li>
+      <li><strong>Stakeholder-connected:</strong> Bridges business needs with team execution</li>
+    </ul>
+
+    <h3>How SM Supports the PO</h3>
+    <table class="info-table">
+      <thead><tr><th>Area</th><th>How the SM Helps</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Backlog management</strong></td><td>Coach on techniques: story mapping, MoSCoW, WSJF prioritization</td></tr>
+        <tr><td><strong>Stakeholder management</strong></td><td>Facilitate stakeholder meetings, protect PO from conflicting demands</td></tr>
+        <tr><td><strong>Product Goal</strong></td><td>Help articulate and communicate a clear Product Goal</td></tr>
+        <tr><td><strong>Refinement</strong></td><td>Facilitate sessions, ensure stories meet INVEST criteria</td></tr>
+        <tr><td><strong>Sprint Planning</strong></td><td>Ensure PO comes prepared with ordered, refined items</td></tr>
+        <tr><td><strong>Saying "No"</strong></td><td>Support PO in pushing back on low-value requests</td></tr>
+      </tbody>
+    </table>
+
+    <div class="info-box warn">
+      <strong>⚠️ Anti-pattern: Absent PO</strong> — If the PO is unavailable, the team can't get clarifications, which leads to assumptions, rework, and missed value. As SM, coach the organization that PO is a full-time commitment.
+    </div>
+  </div>
+
+  <!-- DEVELOPERS DEEP DIVE -->
+  <div class="section" id="developers">
+    <h2>Developers — Deep Dive</h2>
+
+    <div class="role-card dev-team" style="margin-bottom:1rem;">
+      <div class="role-icon">👨‍💻</div>
+      <h4>Accountabilities</h4>
+      <ul>
+        <li>Creating a plan for the Sprint, the <strong>Sprint Backlog</strong></li>
+        <li>Instilling quality by adhering to a <strong>Definition of Done</strong></li>
+        <li>Adapting their plan each day toward the <strong>Sprint Goal</strong></li>
+        <li>Holding each other accountable as professionals</li>
+      </ul>
+    </div>
+
+    <h3>Key Characteristics</h3>
+    <ul>
+      <li><strong>Cross-functional:</strong> Team has all skills needed to create an Increment (dev, test, design, etc.)</li>
+      <li><strong>Self-managing:</strong> Internally decide who does what, when, and how</li>
+      <li><strong>No titles:</strong> Scrum Guide recognizes no titles beyond "Developer" regardless of actual skill</li>
+      <li><strong>Accountable as a group:</strong> Individual contributions don't matter — team delivers the Increment together</li>
+    </ul>
+
+    <h3>How SM Supports Developers</h3>
+    <table class="info-table">
+      <thead><tr><th>Area</th><th>How the SM Helps</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Self-management</strong></td><td>Coach team to make decisions, pull work, and resolve issues themselves</td></tr>
+        <tr><td><strong>Impediment removal</strong></td><td>Clear blockers that are beyond the team's control</td></tr>
+        <tr><td><strong>Focus</strong></td><td>Protect from scope creep, unplanned work, and external interruptions</td></tr>
+        <tr><td><strong>Quality</strong></td><td>Help strengthen DoD, encourage technical practices (TDD, code review)</td></tr>
+        <tr><td><strong>Continuous improvement</strong></td><td>Facilitate effective retrospectives, track improvement actions</td></tr>
+        <tr><td><strong>Sustainability</strong></td><td>Watch for burnout, advocate for sustainable pace</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- STAKEHOLDERS -->
+  <div class="section" id="stakeholders">
+    <h2>Stakeholders</h2>
+    <p>While not part of the Scrum Team, stakeholders play a critical role. They include customers, users, sponsors, management, and other teams.</p>
+
+    <div class="role-card stakeholder" style="margin-bottom:1rem;">
+      <div class="role-icon">🏢</div>
+      <h4>Stakeholder Engagement</h4>
+      <ul>
+        <li><strong>Sprint Review:</strong> Primary formal touchpoint — inspect Increment, provide feedback</li>
+        <li><strong>Backlog influence:</strong> Through the PO, not directly to the team</li>
+        <li><strong>Daily Scrum:</strong> Can observe but NOT participate or disrupt</li>
+        <li><strong>Retrospective:</strong> Not invited — team-only event</li>
+      </ul>
+    </div>
+
+    <h3>SM's Role with Stakeholders</h3>
+    <ul>
+      <li><strong>Educate</strong> on Agile and Scrum — help them understand the process</li>
+      <li><strong>Redirect</strong> requests through proper channels (PO, not direct to devs)</li>
+      <li><strong>Facilitate</strong> collaboration during Sprint Review</li>
+      <li><strong>Shield</strong> the team from unreasonable demands or interference</li>
+      <li><strong>Build trust</strong> by ensuring transparency and predictable delivery</li>
+    </ul>
+  </div>
+
+  <!-- ROLE INTERACTION MAP -->
+  <div class="section" id="interactions">
+    <h2>Role Interaction Map</h2>
+    <table class="info-table">
+      <thead><tr><th>Interaction</th><th>Nature</th><th>SM's Role</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>SM ↔ PO</strong></td>
+          <td>Collaborative — SM helps PO with backlog, planning, stakeholder mgmt</td>
+          <td>Coach, facilitate, support</td>
+        </tr>
+        <tr>
+          <td><strong>SM ↔ Developers</strong></td>
+          <td>Coaching — SM helps team self-manage, removes impediments</td>
+          <td>Serve, coach, protect</td>
+        </tr>
+        <tr>
+          <td><strong>PO ↔ Developers</strong></td>
+          <td>Collaborative — PO clarifies requirements, devs ask questions</td>
+          <td>Facilitate clear communication</td>
+        </tr>
+        <tr>
+          <td><strong>SM ↔ Management</strong></td>
+          <td>Coaching upward — SM educates on Agile, removes org impediments</td>
+          <td>Change agent, educator</td>
+        </tr>
+        <tr>
+          <td><strong>SM ↔ Other SMs</strong></td>
+          <td>Community of Practice — share patterns, solve cross-team issues</td>
+          <td>Collaborate, learn, share</td>
+        </tr>
+        <tr>
+          <td><strong>Team ↔ Stakeholders</strong></td>
+          <td>Sprint Review — demo, feedback, collaboration</td>
+          <td>Facilitate, manage expectations</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+    <a href="scrum-master-role.html" style="color: var(--text-secondary);">← SM Role Deep Dive</a>
+    <a href="safe-scrum.html">SAFe →</a>
+  </div>
+</div>
+
+<footer class="footer"><p>Scrum Master Prep — From Code to Coaching</p></footer>
+<button class="back-to-top" aria-label="Back to top">↑</button>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>
